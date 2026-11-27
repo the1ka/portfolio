@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vorname Nachname – Portfolio</title>
+  <meta name="description" content="Portfolio von Vorname Nachname – Studium, Projekte und Fähigkeiten.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#start" class="nav__logo">VN<span>.</span></a>
+      <button class="nav__toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="#projekte">Projekte</a>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#weitere-projekte">Weitere Projekte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. VORSTELLUNG (HERO) ============ -->
+    <section id="start" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__bild">
+          <!-- PLATZHALTER: eigenes Foto als assets/img/profil.jpg ablegen und src ändern -->
+          <img src="assets/img/profil-platzhalter.svg" alt="Portrait von Vorname Nachname">
+        </div>
+        <div class="hero__text">
+          <p class="eyebrow">Portfolio · Studiengang · Hochschule</p>
+          <h1>Vorname<br><span>Nachname</span></h1>
+          <p class="hero__lead">
+            Kurzer Einleitungssatz über dich. Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit – was dich ausmacht und woran du arbeitest.
+          </p>
+          <div class="hero__buttons">
+            <a href="#projekte" class="btn btn--primary">Projekte ansehen</a>
+            <a href="#ueber-mich" class="btn btn--ghost">Über mich</a>
+          </div>
+        </div>
+      </div>
+      <a href="#projekte" class="hero__scroll" aria-label="Nach unten scrollen">↓</a>
+    </section>
+
+    <!-- ============ 2. DREI PROJEKTE ============ -->
+    <section id="projekte" class="section">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Ausgewählte Arbeiten</p>
+          <h2>Projekte</h2>
+        </header>
+
+        <article class="projekt reveal">
+          <a href="projekte/projekt-1.html" class="projekt__bild">
+            <img src="assets/img/projekt-platzhalter.svg" alt="Vorschaubild Projekt 1">
+          </a>
+          <div class="projekt__text">
+            <span class="projekt__nr">01</span>
+            <h3>Projekttitel Eins</h3>
+            <p>
+              Kurzbeschreibung des Projekts. Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <ul class="tags"><li>Tag</li><li>Tool</li><li>Jahr</li></ul>
+            <a href="projekte/projekt-1.html" class="link-pfeil">Mehr ansehen →</a>
+          </div>
+        </article>
+
+        <article class="projekt projekt--umgekehrt reveal">
+          <a href="projekte/projekt-2.html" class="projekt__bild">
+            <img src="assets/img/projekt-platzhalter.svg" alt="Vorschaubild Projekt 2">
+          </a>
+          <div class="projekt__text">
+            <span class="projekt__nr">02</span>
+            <h3>Projekttitel Zwei</h3>
+            <p>
+              Kurzbeschreibung des Projekts. Ut enim ad minim veniam, quis nostrud
+              exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <ul class="tags"><li>Tag</li><li>Tool</li><li>Jahr</li></ul>
+            <a href="projekte/projekt-2.html" class="link-pfeil">Mehr ansehen →</a>
+          </div>
+        </article>
+
+        <article class="projekt reveal">
+          <a href="projekte/projekt-3.html" class="projekt__bild">
+            <img src="assets/img/projekt-platzhalter.svg" alt="Vorschaubild Projekt 3">
+          </a>
+          <div class="projekt__text">
+            <span class="projekt__nr">03</span>
+            <h3>Projekttitel Drei</h3>
+            <p>
+              Kurzbeschreibung des Projekts. Duis aute irure dolor in reprehenderit in
+              voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            </p>
+            <ul class="tags"><li>Tag</li><li>Tool</li><li>Jahr</li></ul>
+            <a href="projekte/projekt-3.html" class="link-pfeil">Mehr ansehen →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 3. ÜBER MICH ============ -->
+    <section id="ueber-mich" class="section section--dunkel">
+      <div class="container ueber">
+        <div class="ueber__text reveal">
+          <p class="eyebrow">Wer ich bin</p>
+          <h2>Über mich</h2>
+          <p>
+            Ein paar Sätze über dich: Studium, Interessen, was dich antreibt.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.
+            Praesent libero. Sed cursus ante dapibus diam.
+          </p>
+          <p>
+            Zweiter Absatz: Erfahrungen, Praktika, Ziele. Sed nisi. Nulla quis sem at
+            nibh elementum imperdiet. Duis sagittis ipsum.
+          </p>
+          <div class="kontakt">
+            <a href="mailto:name@beispiel.de">E-Mail</a>
+            <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+            <a href="#" target="_blank" rel="noopener">Lebenslauf (PDF)</a>
+          </div>
+        </div>
+        <div class="ueber__skills reveal">
+          <h3>Was ich kann</h3>
+          <ul class="skills">
+            <li><strong>Fähigkeit 1</strong><span>z. B. 3D-Modellierung</span></li>
+            <li><strong>Fähigkeit 2</strong><span>z. B. Game Design</span></li>
+            <li><strong>Fähigkeit 3</strong><span>z. B. Audio / Sounddesign</span></li>
+            <li><strong>Fähigkeit 4</strong><span>z. B. Prototyping</span></li>
+          </ul>
+          <h3>Tools</h3>
+          <ul class="tags tags--hell"><li>Tool</li><li>Tool</li><li>Tool</li><li>Tool</li><li>Tool</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. WEITERE PROJEKTE ============ -->
+    <section id="weitere-projekte" class="section section--hell">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Archiv</p>
+          <h2>Weitere Projekte</h2>
+        </header>
+        <div class="grid">
+          <a href="#" class="karte reveal">
+            <img src="assets/img/projekt-platzhalter.svg" alt="">
+            <h3>Projekt A</h3><p>Kurzbeschreibung in einem Satz.</p>
+          </a>
+          <a href="#" class="karte reveal">
+            <img src="assets/img/projekt-platzhalter.svg" alt="">
+            <h3>Projekt B</h3><p>Kurzbeschreibung in einem Satz.</p>
+          </a>
+          <a href="#" class="karte reveal">
+            <img src="assets/img/projekt-platzhalter.svg" alt="">
+            <h3>Projekt C</h3><p>Kurzbeschreibung in einem Satz.</p>
+          </a>
+          <a href="#" class="karte reveal">
+            <img src="assets/img/projekt-platzhalter.svg" alt="">
+            <h3>Projekt D</h3><p>Kurzbeschreibung in einem Satz.</p>
+          </a>
+          <a href="#" class="karte reveal">
+            <img src="assets/img/projekt-platzhalter.svg" alt="">
+            <h3>Projekt E</h3><p>Kurzbeschreibung in einem Satz.</p>
+          </a>
+          <a href="#" class="karte reveal">
+            <img src="assets/img/projekt-platzhalter.svg" alt="">
+            <h3>Projekt F</h3><p>Kurzbeschreibung in einem Satz.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Vorname Nachname</p>
+      <a href="#start">Nach oben ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

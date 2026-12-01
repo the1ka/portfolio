@@ -141,6 +141,38 @@ h3 { font-size: 1.35rem; }
 .ueber__text h2 { margin-bottom: 1.5rem; }
 .ueber__text p { opacity: .85; margin-bottom: 1rem; max-width: 36rem; }
 .ueber__skills h3 { margin-bottom: 1.25rem; color: var(--gruen-hell); font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; }
+/* Fähigkeiten als Kacheln mit App-Icon */
+.skill-gruppe {
+  font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  opacity: .55; margin: 1.75rem 0 .75rem;
+}
+.skill-gruppe:first-of-type { margin-top: 0; }
+.skill-kacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .75rem; }
+.skill {
+  display: flex; align-items: center; gap: .9rem;
+  padding: .8rem 1rem;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 12px;
+  transition: background .2s, border-color .2s, transform .2s;
+}
+.skill:hover { background: rgba(255,255,255,.1); border-color: var(--gruen-hell); transform: translateY(-2px); }
+.skill__icon {
+  flex: none; width: 44px; height: 44px; border-radius: 10px;
+  display: grid; place-items: center;
+  font-weight: 800; font-size: 1rem; color: #fff;
+}
+.skill__icon svg { width: 20px; height: auto; }
+.skill__icon--figma  { background: #1e1e1e; }
+.skill__icon--adobe  { background: #eb1000; }
+.skill__icon--html   { background: #e34f26; font-size: .85rem; }
+.skill__icon--css    { background: #1572b6; }
+.skill__icon--svelte { background: #ff3e00; font-size: 1.2rem; }
+.skill__icon--fusion { background: #f5a623; color: #1e1e1e; font-size: 1.2rem; }
+.skill__text { display: flex; flex-direction: column; line-height: 1.25; }
+.skill__text strong { font-size: .98rem; }
+.skill__text small { font-size: .8rem; opacity: .6; }
+
 .skills { margin-bottom: 2.5rem; }
 .skills li {
   display: flex; justify-content: space-between; gap: 1rem;

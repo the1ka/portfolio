@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projekttitel Drei – Aurelia Eidemiller</title>
+  <title>A Day with Homo Sapiens – Aurelia Eidemiller</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -22,35 +22,87 @@
   <main class="detail">
     <div class="container">
       <a href="../index.html#projekte" class="detail__zurueck">← Zurück zu den Projekten</a>
-      <p class="eyebrow">Projekt 03</p>
-      <h1>Projekttitel Drei</h1>
+      <p class="eyebrow">Projekt 03 · Interactive Communication Systems</p>
+      <h1>A Day with Homo Sapiens</h1>
       <p class="detail__intro">
-        Ein bis zwei Sätze, worum es in dem Projekt geht. Lorem ipsum dolor sit amet,
-        consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+        Eine interaktive Ausstellung für Kinder und Familien: Besucher*innen erleben einen Tag im
+        Leben eines frühen Menschen vor über 40.000 Jahren. Sie blättern dazu durch ein echtes Buch,
+        fassen Steine an und spielen Mini-Spiele auf einem projizierten Tisch, ganz ohne Touchscreen.
       </p>
 
-      <!-- PLATZHALTER: Hauptbild des Projekts -->
-      <img class="detail__hauptbild" src="../assets/img/projekt-platzhalter.svg" alt="Hauptbild Projekt 3">
+      <img class="detail__hauptbild" src="../assets/img/homo-sapiens/hs-projektion.jpg" alt="Projizierte Szene: zwei frühe Menschen am Lagerfeuer in einer Höhle">
 
       <dl class="detail__fakten">
-        <div><dt>Jahr</dt><dd>2026</dd></div>
-        <div><dt>Kurs / Modul</dt><dd>Modulname</dd></div>
-        <div><dt>Rolle</dt><dd>z. B. Design &amp; Umsetzung</dd></div>
-        <div><dt>Tools</dt><dd>Tool, Tool, Tool</dd></div>
+        <div><dt>Semester</dt><dd>WS 2025/26</dd></div>
+        <div><dt>Kurs</dt><dd>Interactive Communication Systems (IG2), HfG Schwäbisch Gmünd</dd></div>
+        <div><dt>Team</dt><dd>Magali Wilhelm Miret, Shilei Xu, Aurelia Eidemiller</dd></div>
+        <div><dt>Technik</dt><dd>Digitale Illustration, Web, Mikrocontroller, Projektion</dd></div>
       </dl>
 
       <div class="detail__inhalt">
         <h2>Aufgabe</h2>
-        <p>Was war die Aufgabenstellung? Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.</p>
-        <h2>Vorgehen</h2>
-        <p>Wie bist du vorgegangen? Recherche, Skizzen, Prototypen. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
+        <p>
+          Wir sollten ein interaktives Exponat entwickeln, das Besucher*innen über reine Bildschirm-Interaktion
+          hinaus einbindet und ein Thema auf spielerische und einprägsame Weise vermittelt.
+        </p>
+
+        <h2>Konzept</h2>
+        <p>
+          Aus zwei Themen (Südsternhimmel oder frühe Menschen) wählten wir die frühen Menschen, weil sie viele
+          Ideen für Interaktionen mit Berührung und Bewegung boten. Unsere Recherche gliederten wir in
+          Werkzeugbau, Essen, Jagd, Kunst und Zusammenleben. Als Zielgruppe legten wir Kinder und Familien fest.
+          Unsere Anforderungen: interaktiv und lustig, mehrere Sinne ansprechen, immersiv sein, keine Klischees
+          über Urmenschen bedienen und auf Touchscreens verzichten.
+        </p>
+
+        <h2>Story</h2>
+        <p>
+          Statt einzelner Stationen verbanden wir alle Themen zu einer Geschichte: <strong>„Ein Tag im Leben eines
+          Homo Sapiens“</strong>. Sie ist wie ein Bilderbuch in fünf Kapitel gegliedert: Aufwachen und Werkzeuge
+          bauen, die Jagd, die Begegnung mit Neandertalern, die Entscheidung zwischen Kooperation und Kampf,
+          und eine Feier am Abend mit Kochen und Höhlenmalerei.
+        </p>
+
+        <h2>Interaktion &amp; Gestaltung</h2>
+        <p>
+          Die Besucher*innen bedienen das Exponat auf vier Arten: Sie fassen echte Steine an, um Werkzeuge
+          herzustellen, spielen Mini-Spiele wie ein „Hau den Maulwurf“ bei der Jagd, wechseln mit dem Buch die
+          Kapitel und berühren Elemente auf dem projizierten Tisch. Der Stil ist illustrativ und kindgerecht,
+          wie in Kinderbüchern und Comics. Insgesamt entstanden über 100 handgezeichnete digitale Illustrationen.
+        </p>
+
+        <h2>Technische Umsetzung</h2>
+        <p>
+          Kapazitive Sensoren unter dem Tisch erkennen Berührungen unsichtbar. Statt Lichtschranken liest ein
+          Barcode-Scanner aus, welche Seite im Buch aufgeschlagen ist. Ein Mikrocontroller gibt die Eingaben wie
+          eine Tastatur an eine Website im Browser weiter, und ein Projektor zeigt die Szenen auf dem Tisch.
+          Jede Komponente wurde einzeln getestet und dann zusammengeführt. Am aufwendigsten war es, die acht
+          Berührungsflächen zuverlässig einzustellen.
+        </p>
+
+        <h2>Meine Rolle</h2>
+        <ul class="rolle">
+          <li><strong>Story:</strong> die Geschichte und ihre Kapitel geschrieben</li>
+          <li><strong>Art:</strong> die Hintergründe gezeichnet</li>
+          <li>Mitarbeit an der Konzeptentwicklung</li>
+          <li>Mitarbeit beim Prototyping</li>
+          <li>Mithilfe bei der technischen Umsetzung und beim Aufbau des Exponats</li>
+        </ul>
+
         <h2>Ergebnis</h2>
-        <p>Was ist herausgekommen, was hast du gelernt? Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.</p>
+        <p>
+          Ein Exponat, das Geschichte, Anfassen und Lerninhalte verbindet und Neugier und Empathie für unsere
+          Vorfahren weckt. Mit mehr Zeit würden wir eine Kamera statt des Barcode-Scanners einsetzen,
+          weitere Handlungsstränge und Enden umsetzen und das Buch gedruckt produzieren.
+        </p>
       </div>
 
-      <div class="detail__galerie">
-        <img src="../assets/img/projekt-platzhalter.svg" alt="">
-        <img src="../assets/img/projekt-platzhalter.svg" alt="">
+      <div class="detail__galerie detail__galerie--folien">
+        <img src="../assets/img/homo-sapiens/hs-hintergruende.jpg" alt="Gezeichnete Hintergründe: Hügel, Fluss, Wald und Höhle bei Tag und Nacht">
+        <img src="../assets/img/homo-sapiens/hs-figuren.jpg" alt="Illustrierte Figuren der frühen Menschen">
+        <img src="../assets/img/homo-sapiens/hs-skizzen.jpg" alt="Skizzen und Storyboards aus der Konzeptphase">
+        <img src="../assets/img/homo-sapiens/hs-aufbau.jpg" alt="Projizierter Tisch mit Buch beim Aufbau">
+        <img src="../assets/img/homo-sapiens/hs-technik.jpg" alt="Schema des technischen Aufbaus mit Projektor, Laptop, Barcode-Scanner und Sensoren">
       </div>
 
       <p style="margin-top:4rem"><a href="projekt-1.html" class="link-pfeil">Nächstes Projekt →</a></p>

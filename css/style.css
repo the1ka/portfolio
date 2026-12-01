@@ -200,6 +200,9 @@ h3 { font-size: 1.35rem; }
 .rolle li::before { content: ""; position: absolute; left: 0; top: .55em; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gruen-hell); box-shadow: 0 0 0 3px var(--gruen-blass); }
 .detail__galerie { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 4rem; }
 .detail__galerie img { border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+/* Präsentationsfolien: ganz zeigen, nicht beschneiden */
+.detail__galerie--folien { grid-template-columns: 1fr; }
+.detail__galerie--folien img { aspect-ratio: auto; border: 1px solid #dde7e1; }
 
 /* ---------- Handy / Tablet ---------- */
 @media (max-width: 820px) {

@@ -195,6 +195,9 @@ h3 { font-size: 1.35rem; }
 .detail__inhalt { max-width: 44rem; }
 .detail__inhalt h2 { font-size: 1.75rem; margin: 3rem 0 1rem; }
 .detail__inhalt p { color: var(--text-leise); margin-bottom: 1rem; }
+.rolle { display: grid; gap: .6rem; margin-bottom: 1rem; }
+.rolle li { position: relative; padding-left: 1.75rem; font-weight: 500; }
+.rolle li::before { content: ""; position: absolute; left: 0; top: .55em; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gruen-hell); box-shadow: 0 0 0 3px var(--gruen-blass); }
 .detail__galerie { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 4rem; }
 .detail__galerie img { border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
 

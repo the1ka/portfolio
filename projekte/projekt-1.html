@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projekttitel Eins – Vorname Nachname</title>
+  <title>LEAN – Move with Balance – Vorname Nachname</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -22,35 +22,84 @@
   <main class="detail">
     <div class="container">
       <a href="../index.html#projekte" class="detail__zurueck">← Zurück zu den Projekten</a>
-      <p class="eyebrow">Projekt 01</p>
-      <h1>Projekttitel Eins</h1>
+      <p class="eyebrow">Projekt 01 · Interface Design</p>
+      <h1>LEAN – Move with Balance</h1>
       <p class="detail__intro">
-        Ein bis zwei Sätze, worum es in dem Projekt geht. Lorem ipsum dolor sit amet,
-        consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+        Ein Controller, mit dem man einen Greifarm-Roboter mit dem ganzen Körper steuert:
+        Durch Gewichtsverlagerung auf einer Balance-Plattform fährt und lenkt der Roboter,
+        über einen Lenkergriff werden Rotation und Greifarm feinmotorisch bedient.
       </p>
 
-      <!-- PLATZHALTER: Hauptbild des Projekts -->
-      <img class="detail__hauptbild" src="../assets/img/projekt-platzhalter.svg" alt="Hauptbild Projekt 1">
+      <img class="detail__hauptbild" src="../assets/img/lean/lean-rendering.jpg" alt="Rendering des LEAN-Controllers in einer Lagerhalle">
 
       <dl class="detail__fakten">
-        <div><dt>Jahr</dt><dd>2026</dd></div>
-        <div><dt>Kurs / Modul</dt><dd>Modulname</dd></div>
-        <div><dt>Rolle</dt><dd>z. B. Design &amp; Umsetzung</dd></div>
-        <div><dt>Tools</dt><dd>Tool, Tool, Tool</dd></div>
+        <div><dt>Semester</dt><dd>WS 2025/26</dd></div>
+        <div><dt>Kurs</dt><dd>Interface Design (IG2), HfG Schwäbisch Gmünd</dd></div>
+        <div><dt>Team</dt><dd>Ajana Windisch, Aurelia Eidemiller, Shilei Xu</dd></div>
+        <div><dt>Tools</dt><dd>Blender, Arduino, 3D-Druck</dd></div>
       </dl>
 
       <div class="detail__inhalt">
         <h2>Aufgabe</h2>
-        <p>Was war die Aufgabenstellung? Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.</p>
+        <p>
+          Wir sollten einen eigenen Controller für einen Greifarm-Roboter aus dem Prototyping-Labor
+          entwickeln. Er musste Fahren (vor, zurück, links, rechts), Rotation sowie Öffnen, Schließen
+          und Ausfahren des Greifarms steuern können.
+        </p>
+
+        <h2>Konzept</h2>
+        <p>
+          Nach einer Ideenphase mit der Crazy-Eight-Methode entschieden wir uns bewusst für die größere
+          Herausforderung: einen Controller nach dem Vorbild von Segway und Balance-Board. Statt nur mit
+          den Händen steuert der ganze Körper die Richtung, die Hände übernehmen die präzisen Aufgaben.
+          Als Einsatzort legten wir eine automatisierte Lagerhalle fest.
+        </p>
+
         <h2>Vorgehen</h2>
-        <p>Wie bist du vorgegangen? Recherche, Skizzen, Prototypen. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
+        <p>
+          <strong>Prototyping:</strong> Die Balance-Plattform durchlief mehrere Stufen, von Schaumstoff
+          über eine Holzkonstruktion bis zu einer Platte mit gestuften runden Holzscheiben, mit der wir
+          Neigung und Nullpunkt genau einstellen konnten. Technisch wechselten wir vom Neigungssensor zu
+          Buttons, die beim Lehnen ausgelöst werden. Der Lenker steuerte anfangs über Potentiometer und
+          einen Button, alles programmiert mit Arduino.
+        </p>
+        <p>
+          <strong>User-Testing:</strong> In sechs Tests ordneten Testpersonen die Funktionen zuerst ohne
+          Anfassen zu (Affordance), dann steuerten sie eine Simulation des Roboters. Die größten Probleme:
+          zu empfindliche Rotation, ein schwer erkennbarer Greifarm und ein unsicherer Stand.
+        </p>
+        <p>
+          <strong>Überarbeitung:</strong> Buttons ersetzten die ungenauen Potentiometer, Federn bringen den
+          Lenker in die Nullstellung zurück, ein kurzer Daumenhebel öffnet den Greifarm, und Schienen
+          stabilisieren die Plattform. Ein zweiter User-Test zeigte, dass die Probleme gelöst waren.
+        </p>
+        <p>
+          <strong>Design:</strong> Aus Moodboards und Skizzen entstand in Blender das finale Produktdesign:
+          einfache geometrische Formen, eine fest stehende Grundplatte und ein Rendering im Kontext Lagerhalle.
+        </p>
+
+        <h2>Meine Rolle</h2>
+        <ul class="rolle">
+          <li>Mitarbeit beim Bau der Prototypen</li>
+          <li>3D-Modell des Controllers in Blender</li>
+          <li>Verkabelung und technische Umsetzung mit Arduino</li>
+          <li>Vorbereitung der Teile für den 3D-Druck</li>
+          <li>Durchführung der User-Tests</li>
+        </ul>
+
         <h2>Ergebnis</h2>
-        <p>Was ist herausgekommen, was hast du gelernt? Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.</p>
+        <p>
+          Ein funktionsfähiger, im User-Test bestätigter Controller und ein ausgearbeitetes Produktdesign.
+          Als nächste Schritte haben wir einen Start-Stopp-Mechanismus für sicheres Auf- und Absteigen
+          und eine feinere Abstimmung des Greifarms festgehalten.
+        </p>
       </div>
 
       <div class="detail__galerie">
-        <img src="../assets/img/projekt-platzhalter.svg" alt="">
-        <img src="../assets/img/projekt-platzhalter.svg" alt="">
+        <img src="../assets/img/lean/lean-prototyp-stufen.jpg" alt="Frühe Prototypen der Balance-Plattform aus Holz und Schaumstoff">
+        <img src="../assets/img/lean/lean-verkabelung.jpg" alt="Verkabelung des Lenker-Prototyps">
+        <img src="../assets/img/lean/lean-lenker.jpg" alt="3D-gedruckter Lenkergriff">
+        <img src="../assets/img/lean/lean-usertest.jpg" alt="Testperson auf dem fertigen Prototyp">
       </div>
 
       <p style="margin-top:4rem"><a href="projekt-2.html" class="link-pfeil">Nächstes Projekt →</a></p>

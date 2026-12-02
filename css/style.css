@@ -70,10 +70,8 @@ h3 { font-size: 1.35rem; }
   font-weight: 600;
   transition: transform .2s, background .2s, color .2s;
 }
-.btn:hover { transform: translateY(-2px); }
 .btn--primary { background: var(--gruen-hell); color: var(--gruen-dunkel); }
 .btn--ghost { border: 2px solid rgba(255,255,255,.4); color: var(--weiss); }
-.btn--ghost:hover { border-color: var(--weiss); }
 
 .link-pfeil { font-weight: 600; color: var(--gruen); border-bottom: 2px solid currentColor; padding-bottom: 2px; }
 .link-pfeil:hover { color: var(--gruen-dunkel); }
@@ -156,7 +154,6 @@ h3 { font-size: 1.35rem; }
   border-radius: 12px;
   transition: background .2s, border-color .2s, transform .2s;
 }
-.skill:hover { background: rgba(255,255,255,.1); border-color: var(--gruen-hell); transform: translateY(-2px); }
 .skill__icon {
   flex: none; width: 44px; height: 44px; border-radius: 10px;
   display: grid; place-items: center;
@@ -169,6 +166,7 @@ h3 { font-size: 1.35rem; }
 .skill__icon--css    { background: #1572b6; }
 .skill__icon--svelte { background: #ff3e00; font-size: 1.2rem; }
 .skill__icon--fusion { background: #f5a623; color: #1e1e1e; font-size: 1.2rem; }
+.skill__icon--blender { background: #e87d0d; font-size: 1.2rem; }
 .skill__text { display: flex; flex-direction: column; line-height: 1.25; }
 .skill__text strong { font-size: .98rem; }
 .skill__text small { font-size: .8rem; opacity: .6; }
@@ -185,7 +183,6 @@ h3 { font-size: 1.35rem; }
   border: 1.5px solid rgba(255,255,255,.35);
   font-weight: 500; transition: background .2s, color .2s, border-color .2s;
 }
-.kontakt a:hover { background: var(--gruen-hell); color: var(--gruen-dunkel); border-color: var(--gruen-hell); }
 
 /* ---------- Weitere Projekte (Raster) ---------- */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.75rem; }

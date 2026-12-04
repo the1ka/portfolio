@@ -186,6 +186,10 @@ h3 { font-size: 1.35rem; }
   font-weight: 500; transition: background .2s, color .2s, border-color .2s;
 }
 
+/* ---------- Kontakt (unten) ---------- */
+.kontakt-bereich__text { max-width: 36rem; font-size: 1.15rem; color: var(--text-leise); }
+.kontakt-bereich .kontakt a { border-color: var(--gruen); color: var(--gruen-dunkel); font-weight: 600; }
+
 /* ---------- Weitere Projekte (Raster) ---------- */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.75rem; }
 .karte {
@@ -278,4 +282,24 @@ h3 { font-size: 1.35rem; }
 @media (max-width: 820px) {
   .ergebnis { grid-template-columns: 1fr; gap: 1rem; }
   .modell model-viewer { height: 420px; }
+}
+
+/* ---------- Weitere Projekte: Link & Liste ---------- */
+.mehr-projekte { margin-top: 3rem; text-align: right; font-size: 1.25rem; }
+.liste { list-style: none; margin-top: 3rem; border-top: 1px solid #dde7e1; }
+.liste__eintrag {
+  display: grid; grid-template-columns: 120px 1fr auto auto; gap: 1.5rem; align-items: center;
+  padding: 1.25rem 0; border-bottom: 1px solid #dde7e1;
+}
+.liste__eintrag img { width: 120px; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px; background: var(--gruen-blass); }
+.liste__text { display: flex; flex-direction: column; gap: .25rem; }
+.liste__text strong { font-size: 1.2rem; }
+.liste__text small { color: var(--text-leise); font-size: .95rem; }
+.liste__kurs { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--gruen); font-weight: 600; }
+.liste__pfeil { font-size: 1.5rem; color: var(--gruen); }
+@media (max-width: 820px) {
+  .liste__eintrag { grid-template-columns: 80px 1fr auto; gap: 1rem; }
+  .liste__eintrag img { width: 80px; }
+  .liste__kurs { display: none; }
+  .mehr-projekte { text-align: left; }
 }

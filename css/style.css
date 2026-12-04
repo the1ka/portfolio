@@ -122,6 +122,8 @@ h3 { font-size: 1.35rem; }
 .projekt__bild { border-radius: var(--radius); overflow: hidden; }
 .projekt__bild img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .5s; }
 .projekt__bild:hover img { transform: scale(1.04); }
+.projekt__bild img.bild--ganz { object-fit: contain; }
+.detail__hauptbild.bild--ganz { aspect-ratio: auto; height: auto; max-height: 560px; object-fit: contain; }
 .projekt__nr { font-size: 4rem; font-weight: 800; color: var(--gruen-blass); line-height: 1; display: block; -webkit-text-stroke: 2px var(--gruen); color: transparent; }
 .projekt__text h3 { font-size: 2rem; margin: .5rem 0 1rem; }
 .projekt__text p { color: var(--text-leise); margin-bottom: 1.25rem; }

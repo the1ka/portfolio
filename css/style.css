@@ -264,3 +264,4 @@ h3 { font-size: 1.35rem; }
   .projekt--umgekehrt .projekt__bild { order: 0; }
   .detail__galerie { grid-template-columns: 1fr; }
 }
+.detail__galerie--folien img.bild--schmal { max-width: 560px; justify-self: center; border: none; }

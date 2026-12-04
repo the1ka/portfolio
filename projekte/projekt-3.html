@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>A Day with Homo Sapiens – Aurelia Eidemiller</title>
+  <title>Flock – zusammen finden – Aurelia Eidemiller</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -14,7 +14,6 @@
       <nav class="nav__links">
         <a href="../index.html#projekte">Projekte</a>
         <a href="../index.html#ueber-mich">Über mich</a>
-        <a href="../index.html#weitere-projekte">Weitere Projekte</a>
       </nav>
     </div>
   </header>
@@ -22,87 +21,95 @@
   <main class="detail">
     <div class="container">
       <a href="../index.html#projekte" class="detail__zurueck">← Zurück zu den Projekten</a>
-      <p class="eyebrow">Projekt 03 · Interactive Communication Systems</p>
-      <h1>A Day with Homo Sapiens</h1>
+      <p class="eyebrow">Projekt 03 · Invention Design</p>
+      <h1>Flock – zusammen finden.</h1>
       <p class="detail__intro">
-        Eine interaktive Ausstellung für Kinder und Familien: Besucher*innen erleben einen Tag im
-        Leben eines frühen Menschen vor über 40.000 Jahren. Sie blättern dazu durch ein echtes Buch,
-        fassen Steine an und spielen Mini-Spiele auf einem projizierten Tisch, ganz ohne Touchscreen.
+        Ein Outdoor-Spiel, das digitales Geocaching, lokale Geschichten und echte Begegnungen verbindet.
+        Mit einer App und dem tragbaren Begleiter Wisp suchen Spielende allein oder in Gruppen nach
+        „Echos“: Orten in der Stadt, an denen ein Stück lokaler Kultur oder Geschichte steckt.
       </p>
 
-      <img class="detail__hauptbild" src="../assets/img/homo-sapiens/hs-projektion.jpg" alt="Projizierte Szene: zwei frühe Menschen am Lagerfeuer in einer Höhle">
+      <img class="detail__hauptbild" src="../assets/img/flock/flock-hands.jpg" alt="Zwei Hände halten den Wisp und ein Smartphone mit der Flock-App auf einer Straße">
 
       <dl class="detail__fakten">
-        <div><dt>Semester</dt><dd>WS 2025/26</dd></div>
-        <div><dt>Kurs</dt><dd>Interactive Communication Systems (IG2), HfG Schwäbisch Gmünd</dd></div>
-        <div><dt>Team</dt><dd>Magali Wilhelm Miret, Shilei Xu, Aurelia Eidemiller</dd></div>
-        <div><dt>Technik</dt><dd>Digitale Illustration, Web, Mikrocontroller, Projektion</dd></div>
+        <div><dt>Semester</dt><dd>SoSe 2026</dd></div>
+        <div><dt>Kurs</dt><dd>Invention Design (IG3), HfG Schwäbisch Gmünd</dd></div>
+        <div><dt>Team</dt><dd>Jule Kutzner, Aurelia Eidemiller, Melanie Medlhammer, Yannik Stegmaier</dd></div>
+        <div><dt>Technik</dt><dd>Figma, ESP32-S3 mit rundem Display, 3D-Druck</dd></div>
       </dl>
 
       <div class="detail__inhalt">
-        <h2>Aufgabe</h2>
+        <h2>Problem</h2>
         <p>
-          Wir sollten ein interaktives Exponat entwickeln, das Besucher*innen über reine Bildschirm-Interaktion
-          hinaus einbindet und ein Thema auf spielerische und einprägsame Weise vermittelt.
+          Viele Aktivitäten finden heute vor dem Bildschirm statt, und gerade an einem neuen Wohn- oder
+          Studienort fehlt oft ein Anlass, andere Menschen kennenzulernen. Gleichzeitig bewegen sich viele
+          im Alltag immer auf denselben Wegen und übersehen interessante Orte in ihrer Stadt.
+        </p>
+
+        <h2>Ziel</h2>
+        <p>
+          Flock soll Menschen nach draußen bringen, lokale Kontakte ermöglichen, Zusammenarbeit fördern und
+          reale Orte zu neuen Treffpunkten machen. Technik wird dabei nicht weggelassen, sondern so eingesetzt,
+          dass sie die Aktivität draußen unterstützt, statt die Aufmerksamkeit an den Bildschirm zu binden.
         </p>
 
         <h2>Konzept</h2>
         <p>
-          Aus zwei Themen (Südsternhimmel oder frühe Menschen) wählten wir die frühen Menschen, weil sie viele
-          Ideen für Interaktionen mit Berührung und Bewegung boten. Unsere Recherche gliederten wir in
-          Werkzeugbau, Essen, Jagd, Kunst und Zusammenleben. Als Zielgruppe legten wir Kinder und Familien fest.
-          Unsere Anforderungen: interaktiv und lustig, mehrere Sinne ansprechen, immersiv sein, keine Klischees
-          über Urmenschen bedienen und auf Touchscreens verzichten.
+          Das System besteht aus zwei Teilen. Die <strong>App</strong> dient der Vorbereitung: Echos auf einer Karte
+          oder in einer Liste auswählen, Freunde einladen oder einen öffentlichen Aufruf mit Treffpunkt und Uhrzeit
+          starten. Während der Suche übernimmt <strong>Wisp</strong>, ein kleines Gerät mit rundem Display und LEDs.
+          Er zeigt nur das Nötigste: Richtung, Hinweise und die Nähe zu anderen Spielenden. Wer ein Echo findet,
+          schaltet dessen Geschichte frei und sammelt Punkte, Tokens und Gegenstände für den eigenen Avatar.
         </p>
 
-        <h2>Story</h2>
+        <h2>Persönlichkeit als Spielstart</h2>
         <p>
-          Statt einzelner Stationen verbanden wir alle Themen zu einer Geschichte: <strong>„Ein Tag im Leben eines
-          Homo Sapiens“</strong>. Sie ist wie ein Bilderbuch in fünf Kapitel gegliedert: Aufwachen und Werkzeuge
-          bauen, die Jagd, die Begegnung mit Neandertalern, die Entscheidung zwischen Kooperation und Kampf,
-          und eine Feier am Abend mit Kochen und Höhlenmalerei.
+          Zum Einstieg erleben die Spielenden eine kurze Abenteuergeschichte um den verschollenen Schatz von Wisp.
+          Ihre Entscheidungen funktionieren wie ein spielerischer Persönlichkeitstest nach dem Myers-Briggs-Prinzip.
+          Daraus ergeben sich eine von vier <strong>Klassen</strong> (Analysten, Diplomaten, Wächter und Forscher),
+          ein Tier-Avatar und die Farbwelt der App.
         </p>
 
-        <h2>Interaktion &amp; Gestaltung</h2>
+        <h2>Gestaltung</h2>
         <p>
-          Die Besucher*innen bedienen das Exponat auf vier Arten: Sie fassen echte Steine an, um Werkzeuge
-          herzustellen, spielen Mini-Spiele wie ein „Hau den Maulwurf“ bei der Jagd, wechseln mit dem Buch die
-          Kapitel und berühren Elemente auf dem projizierten Tisch. Der Stil ist illustrativ und kindgerecht,
-          wie in Kinderbüchern und Comics. Insgesamt entstanden über 100 handgezeichnete digitale Illustrationen.
+          <strong>Designsystem:</strong> Jede Klasse hat eine eigene Farbpalette, die sich durch die ganze App zieht.
+          Dazu kommen eine Pixel-Optik, Tier-Avatare und Bedienelemente im Retro-Spiel-Stil, inspiriert von Tamagotchi
+          und Animal Crossing.
         </p>
-
-        <h2>Technische Umsetzung</h2>
         <p>
-          Kapazitive Sensoren unter dem Tisch erkennen Berührungen unsichtbar. Statt Lichtschranken liest ein
-          Barcode-Scanner aus, welche Seite im Buch aufgeschlagen ist. Ein Mikrocontroller gibt die Eingaben wie
-          eine Tastatur an eine Website im Browser weiter, und ein Projektor zeigt die Szenen auf dem Tisch.
-          Jede Komponente wurde einzeln getestet und dann zusammengeführt. Am aufwendigsten war es, die acht
-          Berührungsflächen zuverlässig einzustellen.
+          <strong>App:</strong> Die App ist in vier Bereiche gegliedert: Home mit Karte und Liste, Freunde, Avatar und
+          Erfolge. Eine Statusleiste zeigt überall Level, Fortschritt und gesammelte Echos.
+        </p>
+        <p>
+          <strong>Wisp:</strong> Aus Skizzen entstanden mehrere Gehäuseformen als 3D-Modelle. Die finale Form wurde in
+          Varianten 3D-gedruckt und mit einem ESP32-S3 mit rundem AMOLED-Touchdisplay als Prototyp aufgebaut.
         </p>
 
         <h2>Meine Rolle</h2>
         <ul class="rolle">
-          <li><strong>Story:</strong> die Geschichte und ihre Kapitel geschrieben</li>
-          <li><strong>Art:</strong> die Hintergründe gezeichnet</li>
           <li>Mitarbeit an der Konzeptentwicklung</li>
-          <li>Mitarbeit beim Prototyping</li>
-          <li>Mithilfe bei der technischen Umsetzung und beim Aufbau des Exponats</li>
+          <li>Aufbau des Designsystems</li>
+          <li>Gestaltung der Wireframes</li>
+          <li><strong>Art:</strong> Mitarbeit an der visuellen Gestaltung</li>
+          <li>Ausarbeitung der User Experience</li>
+          <li>Mitarbeit an der finalen Ausarbeitung</li>
         </ul>
 
         <h2>Ergebnis</h2>
         <p>
-          Ein Exponat, das Geschichte, Anfassen und Lerninhalte verbindet und Neugier und Empathie für unsere
-          Vorfahren weckt. Mit mehr Zeit würden wir eine Kamera statt des Barcode-Scanners einsetzen,
-          weitere Handlungsstränge und Enden umsetzen und das Buch gedruckt produzieren.
+          Ein Spielsystem, in dem die App organisiert und dokumentiert, während Wisp draußen begleitet. So rückt das
+          Smartphone in den Hintergrund. Getreu dem Namen geht es bei Flock nicht nur darum, Echos zu finden,
+          sondern auch darum, dass Menschen zusammenfinden.
         </p>
       </div>
 
       <div class="detail__galerie detail__galerie--folien">
-        <img src="../assets/img/homo-sapiens/hs-hintergruende.jpg" alt="Gezeichnete Hintergründe: Hügel, Fluss, Wald und Höhle bei Tag und Nacht">
-        <img src="../assets/img/homo-sapiens/hs-figuren.jpg" alt="Illustrierte Figuren der frühen Menschen">
-        <img src="../assets/img/homo-sapiens/hs-skizzen.jpg" alt="Skizzen und Storyboards aus der Konzeptphase">
-        <img src="../assets/img/homo-sapiens/hs-aufbau.jpg" alt="Projizierter Tisch mit Buch beim Aufbau">
-        <img src="../assets/img/homo-sapiens/hs-technik.jpg" alt="Schema des technischen Aufbaus mit Projektor, Laptop, Barcode-Scanner und Sensoren">
+        <img src="../assets/img/flock/flock-themes.jpg" alt="Die App in den vier Farbwelten der Klassen, mit Karten- und Listenansicht">
+        <img src="../assets/img/flock/flock-klassen.jpg" alt="Die vier Klassen mit ihren Persönlichkeitstypen und Farbpaletten">
+        <img class="bild--schmal" src="../assets/img/flock/flock-profil.jpg" alt="Profil mit Eichhörnchen-Avatar und Erfolge-Ansicht der App">
+        <img src="../assets/img/flock/flock-skizzen.jpg" alt="Skizzen verschiedener Formen für den Wisp">
+        <img src="../assets/img/flock/flock-prototypen.jpg" alt="3D-gedruckte Wisp-Prototypen in Weiß und Grün">
+        <img src="../assets/img/flock/flock-render.jpg" alt="Rendering von zwei Wisps auf einer Wiese mit Hinweis auf dem Display">
       </div>
 
       <p style="margin-top:4rem"><a href="projekt-1.html" class="link-pfeil">Nächstes Projekt →</a></p>

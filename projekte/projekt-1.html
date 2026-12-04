@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LEAN – Move with Balance – Aurelia Eidemiller</title>
   <link rel="stylesheet" href="../css/style.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 </head>
 <body>
   <header class="nav">
@@ -86,12 +87,26 @@
           <li>Durchführung der User-Tests</li>
         </ul>
 
-        <h2>Ergebnis</h2>
-        <p>
-          Ein funktionsfähiger, im User-Test bestätigter Controller und ein ausgearbeitetes Produktdesign.
-          Als nächste Schritte haben wir einen Start-Stopp-Mechanismus für sicheres Auf- und Absteigen
-          und eine feinere Abstimmung des Greifarms festgehalten.
-        </p>
+      </div>
+
+      <div class="detail__inhalt ergebnis">
+        <div class="ergebnis__text">
+          <h2>Ergebnis</h2>
+          <p>
+            Ein funktionsfähiger, im User-Test bestätigter Controller und ein ausgearbeitetes Produktdesign.
+            Als nächste Schritte haben wir einen Start-Stopp-Mechanismus für sicheres Auf- und Absteigen
+            und eine feinere Abstimmung des Greifarms festgehalten.
+          </p>
+        </div>
+
+        <figure class="modell">
+          <model-viewer src="../assets/models/lean-controller.glb"
+            alt="3D-Modell des LEAN-Controllers"
+            camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="20deg"
+            interaction-prompt="none" shadow-intensity="0.8" exposure="1.1"
+            camera-orbit="35deg 78deg auto" environment-image="neutral"></model-viewer>
+          <figcaption>3D-Modell aus Blender: zum Drehen mit der Maus ziehen, zum Zoomen scrollen.</figcaption>
+        </figure>
       </div>
 
       <div class="detail__galerie">

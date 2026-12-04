@@ -140,38 +140,38 @@ h3 { font-size: 1.35rem; }
 .ueber { display: grid; grid-template-columns: 1.3fr 1fr; gap: 5rem; }
 .ueber__text h2 { margin-bottom: 1.5rem; }
 .ueber__text p { opacity: .85; margin-bottom: 1rem; max-width: 36rem; }
-.ueber__skills h3 { margin-bottom: 1.25rem; color: var(--gruen-hell); font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; }
+.ueber__skills h3 { margin-bottom: 1rem; color: var(--gruen-hell); font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; }
 /* Fähigkeiten als Kacheln mit App-Icon */
 .skill-gruppe {
   font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
-  opacity: .55; margin: 1.75rem 0 .75rem;
+  opacity: .55; margin: 1.25rem 0 .5rem;
 }
 .skill-gruppe:first-of-type { margin-top: 0; }
-.skill-kacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .75rem; }
+.skill-kacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: .5rem; }
 .skill {
-  display: flex; align-items: center; gap: .9rem;
-  padding: .8rem 1rem;
+  display: flex; align-items: center; gap: .65rem;
+  padding: .5rem .7rem;
   background: rgba(255,255,255,.06);
   border: 1px solid rgba(255,255,255,.12);
-  border-radius: 12px;
+  border-radius: 10px;
   transition: background .2s, border-color .2s, transform .2s;
 }
 .skill__icon {
-  flex: none; width: 44px; height: 44px; border-radius: 10px;
+  flex: none; width: 32px; height: 32px; border-radius: 8px;
   display: grid; place-items: center;
-  font-weight: 800; font-size: 1rem; color: #fff;
+  font-weight: 800; font-size: .8rem; color: #fff;
 }
-.skill__icon svg { width: 20px; height: auto; }
+.skill__icon svg { width: 14px; height: auto; }
 .skill__icon--figma  { background: #1e1e1e; }
 .skill__icon--adobe  { background: #eb1000; }
-.skill__icon--html   { background: #e34f26; font-size: .85rem; }
+.skill__icon--html   { background: #e34f26; font-size: .68rem; }
 .skill__icon--css    { background: #1572b6; }
-.skill__icon--svelte { background: #ff3e00; font-size: 1.2rem; }
-.skill__icon--fusion { background: #f5a623; color: #1e1e1e; font-size: 1.2rem; }
-.skill__icon--blender { background: #e87d0d; font-size: 1.2rem; }
+.skill__icon--svelte { background: #ff3e00; font-size: .95rem; }
+.skill__icon--fusion { background: #f5a623; color: #1e1e1e; font-size: .95rem; }
+.skill__icon--blender { background: #e87d0d; font-size: .95rem; }
 .skill__text { display: flex; flex-direction: column; line-height: 1.25; }
-.skill__text strong { font-size: .98rem; }
-.skill__text small { font-size: .8rem; opacity: .6; }
+.skill__text strong { font-size: .85rem; }
+.skill__text small { font-size: .7rem; opacity: .6; }
 
 .skills { margin-bottom: 2.5rem; }
 .skills li {
@@ -286,20 +286,10 @@ h3 { font-size: 1.35rem; }
 
 /* ---------- Weitere Projekte: Link & Liste ---------- */
 .mehr-projekte { margin-top: 3rem; text-align: right; font-size: 1.25rem; }
-.liste { list-style: none; margin-top: 3rem; border-top: 1px solid #dde7e1; }
-.liste__eintrag {
-  display: grid; grid-template-columns: 120px 1fr auto auto; gap: 1.5rem; align-items: center;
-  padding: 1.25rem 0; border-bottom: 1px solid #dde7e1;
-}
-.liste__eintrag img { width: 120px; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px; background: var(--gruen-blass); }
-.liste__text { display: flex; flex-direction: column; gap: .25rem; }
-.liste__text strong { font-size: 1.2rem; }
-.liste__text small { color: var(--text-leise); font-size: .95rem; }
-.liste__kurs { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--gruen); font-weight: 600; }
-.liste__pfeil { font-size: 1.5rem; color: var(--gruen); }
-@media (max-width: 820px) {
-  .liste__eintrag { grid-template-columns: 80px 1fr auto; gap: 1rem; }
-  .liste__eintrag img { width: 80px; }
-  .liste__kurs { display: none; }
-  .mehr-projekte { text-align: left; }
-}
+.grid--drei { grid-template-columns: repeat(3, 1fr); margin-top: 3rem; }
+.grid--drei .karte { border: 1px solid #dde7e1; padding-bottom: 1.5rem; }
+.grid--drei .karte img.bild--ganz { object-fit: contain; padding: 1rem; background: var(--weiss); }
+.karte__kurs { font-size: .75rem !important; text-transform: uppercase; letter-spacing: .1em; color: var(--gruen) !important; font-weight: 600; margin-bottom: .35rem; }
+@media (max-width: 960px) { .grid--drei { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .grid--drei { grid-template-columns: 1fr; } }
+@media (max-width: 820px) { .mehr-projekte { text-align: left; } }

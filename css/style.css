@@ -83,15 +83,29 @@ h3 { font-size: 1.35rem; }
   display: flex; align-items: center;
   background: var(--gruen-dunkel);
   color: var(--weiss);
-  padding: 120px 0 80px;
+  padding: 110px 0 0;
+  align-items: stretch;
+  overflow: hidden;
 }
-.hero__inner { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: center; }
+.hero__inner { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: end; }
+.hero__text { align-self: center; padding-bottom: 60px; }
+/* Freigestelltes Foto, unten bündig mit dem grünen Bereich */
+/* Foto mit weißer Sticker-Outline (im Bild selbst enthalten) */
+.hero__bild { align-self: end; }
+/* weiße Linie an der Kontur: direkt am Rand kräftig, nach außen auslaufend */
 .hero__bild img {
-  width: clamp(200px, 26vw, 320px);
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 6px solid var(--gruen-hell);
+  filter:
+    drop-shadow(0 0 1px rgba(255,255,255,.95))
+    drop-shadow(0 0 3px rgba(255,255,255,.7))
+    drop-shadow(0 0 8px rgba(255,255,255,.35))
+    drop-shadow(0 0 18px rgba(255,255,255,.15));
+  animation: foto-ein 1.4s ease-out .15s both;
+  display: block;
+  width: auto;
+  height: min(78vh, 640px);
+  max-width: 42vw;
+  object-fit: contain;
+  object-position: bottom;
 }
 .hero .eyebrow { color: var(--gruen-hell); }
 .hero h1 { font-size: clamp(3rem, 8vw, 6rem); font-weight: 800; margin-bottom: 1.25rem; }
@@ -104,6 +118,10 @@ h3 { font-size: 1.35rem; }
   animation: wippen 2s ease-in-out infinite;
 }
 @keyframes wippen { 50% { transform: translate(-50%, 8px); } }
+@keyframes foto-ein { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero__bild img { animation: none; }
+}
 
 /* ---------- Abschnitte ---------- */
 .section { padding: 120px 0; }
@@ -258,7 +276,10 @@ h3 { font-size: 1.35rem; }
   .nav__links a { padding: 1rem 24px; border-top: 1px solid rgba(255,255,255,.08); }
 
   .hero__inner { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
-  .hero__bild { justify-self: center; }
+  .hero__bild { justify-self: center; order: 2; }
+  .hero__bild img { height: auto; width: min(75vw, 340px); max-width: none; }
+  .hero__text { padding-bottom: 0; }
+  .hero__scroll { display: none; }
   .hero__lead { margin-inline: auto; }
   .hero__buttons { justify-content: center; }
 
@@ -293,3 +314,4 @@ h3 { font-size: 1.35rem; }
 @media (max-width: 960px) { .grid--drei { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .grid--drei { grid-template-columns: 1fr; } }
 @media (max-width: 820px) { .mehr-projekte { text-align: left; } }
+.karte--bald:hover { transform: none; box-shadow: none; }

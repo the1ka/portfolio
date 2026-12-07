@@ -192,7 +192,8 @@ h3 { font-size: 1.35rem; }
 .section--dunkel .link-pfeil:hover { color: var(--hell); }
 .mehr-ueber { margin-top: 2rem; }
 /* eigene Seite „Über mich“: Platz für die feste Navigation */
-.ueber-seite { padding-top: 150px; min-height: 100vh; }
+.ueber-seite { padding-top: 150px; min-height: 100vh; background: var(--hell); }
+.ueber-seite .skill { background: var(--gruen-blass); border-color: transparent; }
 .ueber__text p { opacity: .85; margin-bottom: 1rem; max-width: 36rem; }
 .ueber__skills h3 { margin-bottom: 1rem; color: inherit; font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; }
 /* Fähigkeiten als Kacheln mit App-Icon */
@@ -213,16 +214,15 @@ h3 { font-size: 1.35rem; }
 .skill__icon {
   flex: none; width: 32px; height: 32px; border-radius: 8px;
   display: grid; place-items: center;
-  font-weight: 800; font-size: .8rem; color: #fff;
+  font-weight: 800; font-size: .8rem;
+  background: var(--schwarz); color: var(--hell);
 }
 .skill__icon svg { width: 14px; height: auto; }
-.skill__icon--figma  { background: #1e1e1e; }
-.skill__icon--adobe  { background: #eb1000; }
-.skill__icon--html   { background: #e34f26; font-size: .68rem; }
-.skill__icon--css    { background: #1572b6; }
-.skill__icon--svelte { background: #ff3e00; font-size: .95rem; }
-.skill__icon--fusion { background: #f5a623; color: #1e1e1e; font-size: .95rem; }
-.skill__icon--blender { background: #e87d0d; font-size: .95rem; }
+.skill__icon svg path { fill: var(--hell); }
+.skill__icon--html   { font-size: .68rem; }
+.skill__icon--svelte,
+.skill__icon--fusion,
+.skill__icon--blender { font-size: .95rem; }
 .skill__text { display: flex; flex-direction: column; line-height: 1.25; }
 .skill__text strong { font-size: .85rem; }
 .skill__text small { font-size: .7rem; opacity: .6; }

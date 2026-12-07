@@ -89,16 +89,17 @@ h3 { font-size: 1.35rem; }
 }
 .hero__inner { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: end; }
 .hero__text { align-self: center; padding-bottom: 60px; }
-/* Freigestelltes Foto, unten bündig mit dem grünen Bereich */
-/* Foto mit weißer Sticker-Outline (im Bild selbst enthalten) */
-.hero__bild { align-self: end; }
-/* weiße Linie an der Kontur: direkt am Rand kräftig, nach außen auslaufend */
-.hero__bild img {
+/* Freigestellte Fotos: weiße Linie an der Kontur, direkt am Rand kräftig, nach außen auslaufend */
+.hero__bild img, .foto-fade {
   filter:
     drop-shadow(0 0 1px rgba(255,255,255,.95))
     drop-shadow(0 0 3px rgba(255,255,255,.7))
     drop-shadow(0 0 8px rgba(255,255,255,.35))
     drop-shadow(0 0 18px rgba(255,255,255,.15));
+}
+/* Hero-Foto, unten bündig mit dem grünen Bereich */
+.hero__bild { align-self: end; }
+.hero__bild img {
   animation: foto-ein 1.4s ease-out .15s both;
   display: block;
   width: auto;
@@ -155,8 +156,34 @@ h3 { font-size: 1.35rem; }
 .tags--hell li { background: rgba(61,220,132,.15); color: var(--gruen-hell); }
 
 /* ---------- Über mich ---------- */
-.ueber { display: grid; grid-template-columns: 1.3fr 1fr; gap: 5rem; }
-.ueber__text h2 { margin-bottom: 1.5rem; }
+.ueber {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "text bild" "skills bild";
+  column-gap: 4rem; row-gap: 3rem;
+}
+.ueber__text { grid-area: text; }
+.ueber__skills { grid-area: skills; }
+/* Foto rechts, unten bündig mit dem Ende des grünen Bereichs */
+.ueber__bild { grid-area: bild; align-self: end; margin-bottom: -120px; }
+.ueber__bild img {
+  display: block; width: min(34vw, 440px); height: auto;
+  /* rechts ist der Arm im Foto abgeschnitten: diese Kante weich ausblenden */
+  -webkit-mask-image: linear-gradient(to left, transparent 0, #000 14%);
+  mask-image: linear-gradient(to left, transparent 0, #000 14%);
+}
+#ueber-mich { overflow: hidden; }
+.ueber__text h2, .ueber__text h1 { margin-bottom: 1.5rem; }
+.ueber__text h1 { font-size: clamp(2.5rem, 6vw, 4rem); }
+/* Startseite: nur kurzer Text + Foto */
+.ueber--kurz { grid-template-areas: "text bild"; }
+.ueber--kurz .ueber__text { align-self: center; }
+.ueber--kurz .ueber__text p { font-size: 1.15rem; }
+.section--dunkel .link-pfeil { color: var(--gruen-hell); }
+.section--dunkel .link-pfeil:hover { color: var(--weiss); }
+.mehr-ueber { margin-top: 2rem; }
+/* eigene Seite „Über mich“: Platz für die feste Navigation */
+.ueber-seite { padding-top: 150px; min-height: 100vh; }
 .ueber__text p { opacity: .85; margin-bottom: 1rem; max-width: 36rem; }
 .ueber__skills h3 { margin-bottom: 1rem; color: var(--gruen-hell); font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; }
 /* Fähigkeiten als Kacheln mit App-Icon */
@@ -285,6 +312,11 @@ h3 { font-size: 1.35rem; }
 
   .section { padding: 80px 0; }
   .projekt, .ueber { grid-template-columns: 1fr; gap: 2rem; }
+  .ueber { grid-template-areas: "text" "skills" "bild"; }
+  .ueber--kurz { grid-template-areas: "text" "bild"; }
+  .ueber-seite { padding-top: 110px; }
+  .ueber__bild { justify-self: center; margin-bottom: -80px; }
+  .ueber__bild img { width: min(85vw, 380px); }
   .projekt { margin-bottom: 5rem; }
   .projekt--umgekehrt .projekt__bild { order: 0; }
   .detail__galerie { grid-template-columns: 1fr; }

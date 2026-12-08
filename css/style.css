@@ -116,6 +116,12 @@ h3 { font-size: 1.35rem; }
 .hero h1 { font-size: clamp(3rem, 8vw, 6rem); font-weight: 800; margin-bottom: 1.25rem; }
 .hero h1 span { color: var(--gruen-flaeche); }
 .hero__lead { max-width: 34rem; font-size: 1.15rem; opacity: .85; margin-bottom: 2rem; }
+.hero__bereiche {
+  list-style: none; display: flex; flex-wrap: wrap; gap: .35rem 0;
+  max-width: 36rem; margin-bottom: 2rem;
+  font-size: 1.2rem; font-weight: 600; color: var(--text);
+}
+.hero__bereiche li:not(:last-child)::after { content: "·"; margin: 0 .6rem; color: var(--gruen-flaeche); font-weight: 800; }
 .hero__buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
 .hero__scroll {
   position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
@@ -318,6 +324,7 @@ h3 { font-size: 1.35rem; }
   .hero__text { padding-bottom: 0; }
   .hero__scroll { display: none; }
   .hero__lead { margin-inline: auto; }
+  .hero__bereiche { justify-content: center; margin-inline: auto; font-size: 1.05rem; }
   .hero__buttons { justify-content: center; }
 
   .section { padding: 80px 0; }

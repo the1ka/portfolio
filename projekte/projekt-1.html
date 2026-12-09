@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LEAN – Move with Balance – Aurelia Eidemiller</title>
   <link rel="stylesheet" href="../css/style.css">
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <script>self.ModelViewerElement = { dracoDecoderLocation: new URL("../js/vendor/draco/", location.href).href };</script>
+  <script type="module" src="../js/vendor/model-viewer.min.js"></script>
 </head>
 <body>
   <header class="nav">
@@ -40,57 +41,88 @@
         <div><dt>Tools</dt><dd>Blender, Arduino, 3D-Druck</dd></div>
       </dl>
 
-      <div class="detail__inhalt">
-        <h2>Aufgabe</h2>
-        <p>
-          Wir sollten einen eigenen Controller für einen Greifarm-Roboter aus dem Prototyping-Labor
-          entwickeln. Er musste Fahren (vor, zurück, links, rechts), Rotation sowie Öffnen, Schließen
-          und Ausfahren des Greifarms steuern können.
-        </p>
-
-        <h2>Konzept</h2>
-        <p>
-          Nach einer Ideenphase mit der Crazy-Eight-Methode entschieden wir uns bewusst für die größere
-          Herausforderung: einen Controller nach dem Vorbild von Segway und Balance-Board. Statt nur mit
-          den Händen steuert der ganze Körper die Richtung, die Hände übernehmen die präzisen Aufgaben.
-          Als Einsatzort legten wir eine automatisierte Lagerhalle fest.
-        </p>
+      <div class="detail__inhalt detail__inhalt--breit">
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <h2>Aufgabe</h2>
+            <p>
+              Wir sollten einen <strong>eigenen Controller</strong> für einen <strong>Greifarm-Roboter</strong>
+              aus dem Prototyping-Labor entwickeln. Er musste <strong>Fahren</strong> (vor, zurück, links, rechts),
+              <strong>Rotation</strong> sowie Öffnen, Schließen und Ausfahren des <strong>Greifarms</strong> steuern können.
+            </p>
+            <h2>Konzept</h2>
+            <p>
+              Nach einer Ideenphase mit der <strong>Crazy-Eight-Methode</strong> entschieden wir uns bewusst für die größere
+              Herausforderung: einen Controller nach dem Vorbild von <strong>Segway und Balance-Board</strong>. Statt nur mit
+              den Händen steuert der <strong>ganze Körper</strong> die Richtung, die Hände übernehmen die präzisen Aufgaben.
+              Als Einsatzort legten wir eine <strong>automatisierte Lagerhalle</strong> fest.
+            </p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../assets/img/lean/lean-rendering.jpg" alt="Rendering des LEAN-Controllers in einer Lagerhalle">
+          </figure>
+        </div>
 
         <h2>Vorgehen &amp; meine Rolle</h2>
-        <p>
-          <strong>Prototyping:</strong> Die Balance-Plattform durchlief mehrere Stufen, von Schaumstoff
-          über eine Holzkonstruktion bis zu einer Platte mit gestuften runden Holzscheiben, mit der wir
-          Neigung und Nullpunkt genau einstellen konnten. Ich habe beim Bau dieser Prototypen mitgearbeitet
-          und mich um die Verkabelung und die technische Umsetzung mit Arduino gekümmert. Technisch wechselten
-          wir dabei vom Neigungssensor zu Buttons, die beim Lehnen ausgelöst werden. Der Lenker steuerte
-          anfangs über Potentiometer und einen Button.
-        </p>
-        <p>
-          <strong>User-Testing:</strong> Die User-Tests habe ich mit durchgeführt. In sechs Tests ordneten
-          Testpersonen die Funktionen zuerst ohne Anfassen zu (Affordance), dann steuerten sie eine Simulation
-          des Roboters. Die größten Probleme: zu empfindliche Rotation, ein schwer erkennbarer Greifarm und ein
-          unsicherer Stand.
-        </p>
-        <p>
-          <strong>Überarbeitung:</strong> Buttons ersetzten die ungenauen Potentiometer, Federn bringen den
-          Lenker in die Nullstellung zurück, ein kurzer Daumenhebel öffnet den Greifarm, und Schienen
-          stabilisieren die Plattform. Ein zweiter User-Test zeigte, dass die Probleme gelöst waren.
-        </p>
-        <p>
-          <strong>Design:</strong> Aus Moodboards und Skizzen entstand das finale Produktdesign: einfache
-          geometrische Formen, eine fest stehende Grundplatte und ein Rendering im Kontext Lagerhalle.
-          Ich habe das 3D-Modell des Controllers in Blender gebaut und die Teile für den 3D-Druck vorbereitet.
-        </p>
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p>
+              <strong>Prototyping:</strong> Die Balance-Plattform durchlief mehrere Stufen, von <strong>Schaumstoff</strong>
+              über eine <strong>Holzkonstruktion</strong> bis zu einer Platte mit gestuften runden Holzscheiben, mit der wir
+              Neigung und Nullpunkt genau einstellen konnten. Ich habe beim <strong>Bau dieser Prototypen</strong> mitgearbeitet
+              und mich um die <strong>Verkabelung</strong> und die technische Umsetzung mit <strong>Arduino</strong> gekümmert.
+              Technisch wechselten wir dabei vom Neigungssensor zu <strong>Buttons</strong>, die beim Lehnen ausgelöst werden.
+              Der Lenker steuerte anfangs über Potentiometer und einen Button.
+            </p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../assets/img/lean/lean-prototyp-stufen.jpg" alt="Frühe Prototypen der Balance-Plattform aus Holz und Schaumstoff">
+            <img src="../assets/img/lean/lean-verkabelung.jpg" alt="Verkabelung des Lenker-Prototyps">
+          </figure>
+        </div>
 
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p>
+              <strong>User-Testing:</strong> Die User-Tests habe ich mit durchgeführt. In <strong>sechs Tests</strong> ordneten
+              Testpersonen die Funktionen zuerst ohne Anfassen zu (<strong>Affordance</strong>), dann steuerten sie eine
+              <strong>Simulation</strong> des Roboters. Die größten Probleme: zu <strong>empfindliche Rotation</strong>, ein schwer
+              erkennbarer Greifarm und ein <strong>unsicherer Stand</strong>.
+            </p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../assets/img/lean/lean-usertest.jpg" alt="Testperson auf dem fertigen Prototyp">
+          </figure>
+        </div>
+
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p>
+              <strong>Überarbeitung:</strong> Buttons ersetzten die ungenauen Potentiometer, <strong>Federn</strong> bringen den
+              Lenker in die Nullstellung zurück, ein kurzer <strong>Daumenhebel</strong> öffnet den Greifarm, und
+              <strong>Schienen</strong> stabilisieren die Plattform. Ein <strong>zweiter User-Test</strong> zeigte, dass die
+              Probleme gelöst waren.
+            </p>
+            <p>
+              <strong>Design:</strong> Aus Moodboards und Skizzen entstand das finale Produktdesign: einfache
+              <strong>geometrische Formen</strong>, eine fest stehende Grundplatte und ein Rendering im Kontext Lagerhalle.
+              Ich habe das <strong>3D-Modell</strong> des Controllers in <strong>Blender</strong> gebaut und die Teile für den
+              <strong>3D-Druck</strong> vorbereitet.
+            </p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../assets/img/lean/lean-lenker.jpg" alt="3D-gedruckter Lenkergriff">
+          </figure>
+        </div>
       </div>
 
       <div class="detail__inhalt ergebnis">
         <div class="ergebnis__text">
           <h2>Ergebnis</h2>
           <p>
-            Ein funktionsfähiger, im User-Test bestätigter Controller und ein ausgearbeitetes Produktdesign.
-            Als nächste Schritte haben wir einen Start-Stopp-Mechanismus für sicheres Auf- und Absteigen
-            und eine feinere Abstimmung des Greifarms festgehalten.
+            Ein <strong>funktionsfähiger</strong>, im User-Test bestätigter Controller und ein ausgearbeitetes
+            <strong>Produktdesign</strong>. Als nächste Schritte haben wir einen <strong>Start-Stopp-Mechanismus</strong>
+            für sicheres Auf- und Absteigen und eine feinere Abstimmung des Greifarms festgehalten.
           </p>
         </div>
 
@@ -104,21 +136,34 @@
         </figure>
       </div>
 
-      <div class="detail__galerie">
-        <img src="../assets/img/lean/lean-prototyp-stufen.jpg" alt="Frühe Prototypen der Balance-Plattform aus Holz und Schaumstoff">
-        <img src="../assets/img/lean/lean-verkabelung.jpg" alt="Verkabelung des Lenker-Prototyps">
-        <img src="../assets/img/lean/lean-lenker.jpg" alt="3D-gedruckter Lenkergriff">
-        <img src="../assets/img/lean/lean-usertest.jpg" alt="Testperson auf dem fertigen Prototyp">
-      </div>
-
-      <p style="margin-top:4rem"><a href="projekt-2.html" class="link-pfeil">Nächstes Projekt →</a></p>
+      <section class="weitere">
+        <h2>Weitere Projekte</h2>
+        <div class="grid grid--drei grid--zwei">
+          <a href="projekt-2.html" class="karte">
+            <img class="bild--ganz" src="../assets/img/ostalbmobil/ostalbmobil-app.png" alt="">
+            <p class="karte__kurs">Application Design</p>
+            <h3>Ostalb Mobil – App-Redesign</h3>
+            <p>Redesign der Nahverkehrs-App des Ostalbkreises.</p>
+          </a>
+          <a href="projekt-3.html" class="karte">
+            <img class="bild--ganz" src="../assets/img/flock/flock-gadget-app.png" alt="">
+            <p class="karte__kurs">Invention Design</p>
+            <h3>Flock – zusammen finden.</h3>
+            <p>Outdoor-Spiel aus App und tragbarem Begleiter Wisp.</p>
+          </a>
+        </div>
+      </section>
     </div>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
       <p>© 2026 Aurelia Eidemiller</p>
-      <a href="../index.html">Startseite</a>
+      <nav class="footer__links">
+        <a href="../impressum.html">Impressum</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="../index.html">Startseite</a>
+      </nav>
     </div>
   </footer>
   <script src="../js/main.js"></script>

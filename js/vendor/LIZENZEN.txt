@@ -1,0 +1,2 @@
+model-viewer 3.5.0 – Copyright 2017 Google LLC – BSD-3-Clause – https://github.com/google/model-viewer
+Draco-Decoder 1.5.6 (draco/) – Copyright Google LLC – Apache License 2.0 – https://github.com/google/draco

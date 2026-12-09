@@ -2,6 +2,18 @@
    Portfolio – Farben & Grundeinstellungen
    Farben hier ändern, dann ändert sich die ganze Seite.
    ========================================================= */
+/* Schrift Inter, lokal gespeichert (SIL Open Font License, siehe assets/fonts/LIZENZ.txt) */
+@font-face {
+  font-family: "Inter"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("../assets/fonts/inter-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   /* Drei Grundfarben: warmes Off-White, Schwarz, warmes Grün */
   --hell: #f2efe6;           /* Seitenhintergrund */
@@ -371,3 +383,35 @@ h3 { font-size: 1.35rem; }
 @media (max-width: 620px) { .grid--drei { grid-template-columns: 1fr; } }
 @media (max-width: 820px) { .mehr-projekte { text-align: left; } }
 .karte--bald:hover { transform: none; box-shadow: none; }
+
+/* ---------- Detailseite: Text mit Bild daneben ---------- */
+.detail__inhalt--breit { max-width: none; }
+.detail__inhalt--breit > p { max-width: 44rem; }
+.detail__inhalt strong { color: var(--text); font-weight: 650; }
+.abschnitt { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(2rem, 4vw, 3.5rem); align-items: center; margin: 2.5rem 0; }
+.abschnitt__text > h2:first-child { margin-top: 0; }
+.abschnitt__bild { margin: 0; display: grid; gap: .75rem; }
+.abschnitt__bild img { width: auto; max-width: 100%; max-height: 340px; justify-self: center; border-radius: var(--radius); }
+.abschnitt__bild--folie img { border: 1px solid var(--linie); }
+.abschnitt__bild img + img, .abschnitt__bild img:has(+ img) { max-height: 210px; }
+.abschnitt__bild--schmal img { max-width: 240px; justify-self: center; }
+
+/* ---------- Weitere Projekte unten auf Detailseiten ---------- */
+.weitere { margin-top: 6rem; padding-top: 3rem; border-top: 1px solid var(--linie); }
+.weitere h2 { font-size: 1.75rem; }
+.grid--zwei { grid-template-columns: repeat(2, 1fr); margin-top: 2rem; }
+@media (max-width: 820px) {
+  .abschnitt { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 620px) { .grid--zwei { grid-template-columns: 1fr; } }
+
+/* ---------- Footer-Links & Rechtliches ---------- */
+.footer__links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.footer__inner { gap: 1rem; flex-wrap: wrap; }
+.recht { max-width: 44rem; }
+.recht h2 { font-size: 1.35rem; margin: 2.5rem 0 .75rem; }
+.recht p, .recht li { color: var(--text-leise); margin-bottom: .75rem; }
+.recht ul { list-style: disc; padding-left: 1.25rem; }
+.recht p a, .recht li a { color: var(--gruen); text-decoration: underline; }
+.recht h1 { font-size: clamp(2rem, 7vw, 4rem); overflow-wrap: anywhere; hyphens: auto; }
+.platzhalter { background: #fff3b0; padding: 0 .25em; border-radius: 4px; }

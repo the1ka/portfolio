@@ -39,84 +39,142 @@
         <div><dt>Technik</dt><dd>Figma, ESP32-S3 mit rundem Display, 3D-Druck</dd></div>
       </dl>
 
-      <div class="detail__inhalt">
-        <h2>Problem</h2>
-        <p>
-          Viele Aktivitäten finden heute vor dem Bildschirm statt, und gerade an einem neuen Wohn- oder
-          Studienort fehlt oft ein Anlass, andere Menschen kennenzulernen. Gleichzeitig bewegen sich viele
-          im Alltag immer auf denselben Wegen und übersehen interessante Orte in ihrer Stadt.
-        </p>
+      <div class="detail__inhalt detail__inhalt--breit">
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <h2>Problem</h2>
+            <p>
+              Viele Aktivitäten finden heute <strong>vor dem Bildschirm</strong> statt, und gerade an einem neuen Wohn- oder
+              Studienort fehlt oft ein Anlass, <strong>andere Menschen kennenzulernen</strong>. Gleichzeitig bewegen sich viele
+              im Alltag immer auf denselben Wegen und übersehen interessante Orte in ihrer Stadt.
+            </p>
+            <h2>Ziel</h2>
+            <p>
+              Flock soll Menschen <strong>nach draußen</strong> bringen, <strong>lokale Kontakte</strong> ermöglichen,
+              Zusammenarbeit fördern und <strong>reale Orte zu neuen Treffpunkten</strong> machen. Technik wird dabei nicht
+              weggelassen, sondern so eingesetzt, dass sie die Aktivität draußen unterstützt, statt die Aufmerksamkeit an den
+              Bildschirm zu binden.
+            </p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../assets/img/flock/flock-hands.jpg" alt="Zwei Personen draußen mit Wisp und der Flock-App auf dem Smartphone">
+          </figure>
+        </div>
 
-        <h2>Ziel</h2>
-        <p>
-          Flock soll Menschen nach draußen bringen, lokale Kontakte ermöglichen, Zusammenarbeit fördern und
-          reale Orte zu neuen Treffpunkten machen. Technik wird dabei nicht weggelassen, sondern so eingesetzt,
-          dass sie die Aktivität draußen unterstützt, statt die Aufmerksamkeit an den Bildschirm zu binden.
-        </p>
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <h2>Konzept</h2>
+            <p>
+              Das System besteht aus zwei Teilen. Die <strong>App</strong> dient der Vorbereitung: Echos auf einer Karte
+              oder in einer Liste auswählen, Freunde einladen oder einen <strong>öffentlichen Aufruf</strong> mit Treffpunkt und
+              Uhrzeit starten. Während der Suche übernimmt <strong>Wisp</strong>, ein kleines Gerät mit rundem Display und LEDs.
+              Er zeigt nur das Nötigste: <strong>Richtung</strong>, <strong>Hinweise</strong> und die <strong>Nähe zu anderen
+              Spielenden</strong>. Wer ein Echo findet, schaltet dessen Geschichte frei und sammelt Punkte, Tokens und
+              Gegenstände für den eigenen Avatar. An der Entwicklung dieses Konzepts habe ich mitgearbeitet.
+            </p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../assets/img/flock/flock-render.jpg" alt="Rendering von zwei Wisps auf einer Wiese mit Hinweis auf dem Display">
+          </figure>
+        </div>
 
-        <h2>Konzept</h2>
-        <p>
-          Das System besteht aus zwei Teilen. Die <strong>App</strong> dient der Vorbereitung: Echos auf einer Karte
-          oder in einer Liste auswählen, Freunde einladen oder einen öffentlichen Aufruf mit Treffpunkt und Uhrzeit
-          starten. Während der Suche übernimmt <strong>Wisp</strong>, ein kleines Gerät mit rundem Display und LEDs.
-          Er zeigt nur das Nötigste: Richtung, Hinweise und die Nähe zu anderen Spielenden. Wer ein Echo findet,
-          schaltet dessen Geschichte frei und sammelt Punkte, Tokens und Gegenstände für den eigenen Avatar.
-          An der Entwicklung dieses Konzepts habe ich mitgearbeitet.
-        </p>
-
-        <h2>Persönlichkeit als Spielstart</h2>
-        <p>
-          Zum Einstieg erleben die Spielenden eine kurze Abenteuergeschichte um den verschollenen Schatz von Wisp.
-          Ihre Entscheidungen funktionieren wie ein spielerischer Persönlichkeitstest nach dem Myers-Briggs-Prinzip.
-          Daraus ergeben sich eine von vier <strong>Klassen</strong> (Analysten, Diplomaten, Wächter und Forscher),
-          ein Tier-Avatar und die Farbwelt der App.
-        </p>
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <h2>Persönlichkeit als Spielstart</h2>
+            <p>
+              Zum Einstieg erleben die Spielenden eine kurze <strong>Abenteuergeschichte</strong> um den verschollenen Schatz
+              von Wisp. Ihre Entscheidungen funktionieren wie ein spielerischer <strong>Persönlichkeitstest</strong> nach dem
+              Myers-Briggs-Prinzip. Daraus ergeben sich eine von <strong>vier Klassen</strong> (Analysten, Diplomaten, Wächter
+              und Forscher), ein <strong>Tier-Avatar</strong> und die <strong>Farbwelt</strong> der App.
+            </p>
+          </div>
+          <figure class="abschnitt__bild abschnitt__bild--folie">
+            <img src="../assets/img/flock/flock-klassen.jpg" alt="Die vier Klassen mit ihren Persönlichkeitstypen und Farbpaletten">
+          </figure>
+        </div>
 
         <h2>Vorgehen &amp; meine Rolle</h2>
-        <p>
-          <strong>Designsystem &amp; Art:</strong> Das Designsystem habe ich mit aufgebaut. Jede Klasse hat eine
-          eigene Farbpalette, die sich durch die ganze App zieht. Dazu kommen eine Pixel-Optik, Tier-Avatare und
-          Bedienelemente im Retro-Spiel-Stil, inspiriert von Tamagotchi und Animal Crossing. An dieser visuellen
-          Gestaltung habe ich mitgearbeitet.
-        </p>
-        <p>
-          <strong>Wireframes &amp; User Experience:</strong> Ich habe die Wireframes mitgestaltet und die User
-          Experience der App ausgearbeitet. Die App ist in vier Bereiche gegliedert: Home mit Karte und Liste,
-          Freunde, Avatar und Erfolge. Eine Statusleiste zeigt überall Level, Fortschritt und gesammelte Echos.
-        </p>
-        <p>
-          <strong>Wisp:</strong> Aus Skizzen entstanden mehrere Gehäuseformen als 3D-Modelle. Die finale Form wurde in
-          Varianten 3D-gedruckt und mit einem ESP32-S3 mit rundem AMOLED-Touchdisplay als Prototyp aufgebaut.
-        </p>
-        <p>
-          <strong>Ausarbeitung:</strong> Zum Schluss habe ich an der finalen Ausarbeitung des Projekts mitgewirkt.
-        </p>
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p>
+              <strong>Designsystem &amp; Art:</strong> Das Designsystem habe ich mit aufgebaut. Jede Klasse hat eine
+              <strong>eigene Farbpalette</strong>, die sich durch die ganze App zieht. Dazu kommen eine <strong>Pixel-Optik</strong>,
+              Tier-Avatare und Bedienelemente im <strong>Retro-Spiel-Stil</strong>, inspiriert von Tamagotchi und Animal Crossing.
+              An dieser visuellen Gestaltung habe ich mitgearbeitet.
+            </p>
+          </div>
+          <figure class="abschnitt__bild abschnitt__bild--folie">
+            <img src="../assets/img/flock/flock-themes.jpg" alt="Die App in den vier Farbwelten der Klassen, mit Karten- und Listenansicht">
+          </figure>
+        </div>
+
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p>
+              <strong>Wireframes &amp; User Experience:</strong> Ich habe die <strong>Wireframes</strong> mitgestaltet und die
+              <strong>User Experience</strong> der App ausgearbeitet. Die App ist in <strong>vier Bereiche</strong> gegliedert:
+              Home mit Karte und Liste, Freunde, Avatar und Erfolge. Eine <strong>Statusleiste</strong> zeigt überall Level,
+              Fortschritt und gesammelte Echos.
+            </p>
+          </div>
+          <figure class="abschnitt__bild abschnitt__bild--schmal">
+            <img src="../assets/img/flock/flock-profil.jpg" alt="Profil mit Eichhörnchen-Avatar und Erfolge-Ansicht der App">
+          </figure>
+        </div>
+
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p>
+              <strong>Wisp:</strong> Aus <strong>Skizzen</strong> entstanden mehrere Gehäuseformen als <strong>3D-Modelle</strong>.
+              Die finale Form wurde in Varianten <strong>3D-gedruckt</strong> und mit einem <strong>ESP32-S3</strong> mit rundem
+              AMOLED-Touchdisplay als Prototyp aufgebaut.
+            </p>
+            <p>
+              <strong>Ausarbeitung:</strong> Zum Schluss habe ich an der finalen Ausarbeitung des Projekts mitgewirkt.
+            </p>
+          </div>
+          <figure class="abschnitt__bild abschnitt__bild--folie">
+            <img src="../assets/img/flock/flock-skizzen.jpg" alt="Skizzen verschiedener Formen für den Wisp">
+            <img src="../assets/img/flock/flock-prototypen.jpg" alt="3D-gedruckte Wisp-Prototypen in Weiß und Grün">
+          </figure>
+        </div>
 
         <h2>Ergebnis</h2>
         <p>
-          Ein Spielsystem, in dem die App organisiert und dokumentiert, während Wisp draußen begleitet. So rückt das
-          Smartphone in den Hintergrund. Getreu dem Namen geht es bei Flock nicht nur darum, Echos zu finden,
-          sondern auch darum, dass Menschen zusammenfinden.
+          Ein Spielsystem, in dem die <strong>App organisiert und dokumentiert</strong>, während <strong>Wisp draußen
+          begleitet</strong>. So rückt das Smartphone in den Hintergrund. Getreu dem Namen geht es bei Flock nicht nur darum,
+          Echos zu finden, sondern auch darum, dass <strong>Menschen zusammenfinden</strong>.
         </p>
       </div>
 
-      <div class="detail__galerie detail__galerie--folien">
-        <img src="../assets/img/flock/flock-themes.jpg" alt="Die App in den vier Farbwelten der Klassen, mit Karten- und Listenansicht">
-        <img src="../assets/img/flock/flock-klassen.jpg" alt="Die vier Klassen mit ihren Persönlichkeitstypen und Farbpaletten">
-        <img class="bild--schmal" src="../assets/img/flock/flock-profil.jpg" alt="Profil mit Eichhörnchen-Avatar und Erfolge-Ansicht der App">
-        <img src="../assets/img/flock/flock-skizzen.jpg" alt="Skizzen verschiedener Formen für den Wisp">
-        <img src="../assets/img/flock/flock-prototypen.jpg" alt="3D-gedruckte Wisp-Prototypen in Weiß und Grün">
-        <img src="../assets/img/flock/flock-render.jpg" alt="Rendering von zwei Wisps auf einer Wiese mit Hinweis auf dem Display">
-      </div>
-
-      <p style="margin-top:4rem"><a href="projekt-1.html" class="link-pfeil">Nächstes Projekt →</a></p>
+      <section class="weitere">
+        <h2>Weitere Projekte</h2>
+        <div class="grid grid--drei grid--zwei">
+          <a href="projekt-1.html" class="karte">
+            <img class="bild--ganz" src="../assets/img/lean/lean-logo-controller.png" alt="">
+            <p class="karte__kurs">Interface Design</p>
+            <h3>LEAN – Move with Balance</h3>
+            <p>Controller, der einen Greifarm-Roboter über Gewichtsverlagerung steuert.</p>
+          </a>
+          <a href="projekt-2.html" class="karte">
+            <img class="bild--ganz" src="../assets/img/ostalbmobil/ostalbmobil-app.png" alt="">
+            <p class="karte__kurs">Application Design</p>
+            <h3>Ostalb Mobil – App-Redesign</h3>
+            <p>Redesign der Nahverkehrs-App des Ostalbkreises.</p>
+          </a>
+        </div>
+      </section>
     </div>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
       <p>© 2026 Aurelia Eidemiller</p>
-      <a href="../index.html">Startseite</a>
+      <nav class="footer__links">
+        <a href="../impressum.html">Impressum</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="../index.html">Startseite</a>
+      </nav>
     </div>
   </footer>
   <script src="../js/main.js"></script>

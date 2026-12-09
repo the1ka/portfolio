@@ -415,3 +415,6 @@ h3 { font-size: 1.35rem; }
 .recht p a, .recht li a { color: var(--gruen); text-decoration: underline; }
 .recht h1 { font-size: clamp(2rem, 7vw, 4rem); overflow-wrap: anywhere; hyphens: auto; }
 .platzhalter { background: #fff3b0; padding: 0 .25em; border-radius: 4px; }
+
+.abstand-oben { margin-top: 2.5rem; }
+.abstand-oben-gross { margin-top: 4rem; }

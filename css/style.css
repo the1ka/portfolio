@@ -386,7 +386,7 @@ h3 { font-size: 1.35rem; }
 
 /* ---------- Detailseite: Text mit Bild daneben ---------- */
 .detail__inhalt--breit { max-width: none; }
-.detail__inhalt--breit > p { max-width: 44rem; }
+.detail__inhalt--breit > p, .detail__inhalt--breit > .rolle { max-width: 44rem; }
 .detail__inhalt strong { color: var(--text); font-weight: 650; }
 .abschnitt { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(2rem, 4vw, 3.5rem); align-items: center; margin: 2.5rem 0; }
 .abschnitt__text > h2:first-child { margin-top: 0; }

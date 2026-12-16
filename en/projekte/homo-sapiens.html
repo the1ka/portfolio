@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Day with Homo Sapiens – Aurelia Eidemiller</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo">AE<span>.</span></a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav__links">
+        <a href="../index.html#projekte">Projects</a>
+        <a href="../ueber-mich.html">About me</a>
+        <a href="../index.html#kontakt">Contact</a>
+      </nav>
+      <div class="nav__sprache" role="group" aria-label="Language">
+        <a href="../../projekte/homo-sapiens.html" hreflang="de" lang="de" aria-label="Auf Deutsch umstellen">DE</a>
+        <span aria-current="true">EN</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="detail">
+    <div class="container">
+      <a href="../alle-projekte.html" class="detail__zurueck">← Back to all projects</a>
+      <p class="eyebrow">Further project · Interactive Communication Systems</p>
+      <h1>A Day with Homo Sapiens</h1>
+      <p class="detail__intro">An interactive exhibition for children and families: visitors experience a day in the life of an early human more than 40,000 years ago. They leaf through a real book, touch stones and play mini-games on a projected table, all without a touchscreen.</p>
+
+      <img class="detail__hauptbild" src="../../assets/img/homo-sapiens/hs-projektion.jpg" alt="Projected scene: two early humans by a campfire in a cave">
+
+      <dl class="detail__fakten">
+        <div><dt>Semester</dt><dd>Winter 2025/26</dd></div>
+        <div><dt>Course</dt><dd>Interactive Communication Systems (IG2), HfG Schwäbisch Gmünd</dd></div>
+        <div><dt>Team</dt><dd>Magali Wilhelm Miret, Shilei Xu, Aurelia Eidemiller</dd></div>
+        <div><dt>Technology</dt><dd>Digital illustration, web, microcontroller, projection</dd></div>
+      </dl>
+
+      <div class="detail__inhalt">
+        <h2>Brief</h2>
+        <p>We were asked to develop an interactive exhibit that engages visitors beyond pure screen interaction and conveys a topic in a playful and memorable way.</p>
+
+        <h2>Concept</h2>
+        <p>From two topics (the southern night sky or early humans) we chose early humans because they offered many ideas for interactions with touch and movement. We divided our research into toolmaking, food, hunting, art and living together. We defined children and families as our target group. Our requirements: be interactive and fun, appeal to several senses, be immersive, avoid clichés about prehistoric people and do without touchscreens.</p>
+
+        <h2>My role</h2>
+        <ul class="rolle">
+          <li><strong>Concept:</strong> contributed to developing the concept</li>
+          <li><strong>Story:</strong> wrote the story “A Day in the Life of a Homo Sapiens”</li>
+          <li><strong>Illustration:</strong> drew the backgrounds</li>
+          <li><strong>Prototyping &amp; technology:</strong> helped with prototyping, technical implementation and building the exhibit</li>
+        </ul>
+
+        <h2>Process</h2>
+        <p><strong>Story:</strong> Instead of separate stations, we combined all the topics into one story: <strong>“A Day in the Life of a Homo Sapiens”</strong>. Like a picture book, it is divided into five chapters: waking up and making tools, the hunt, the encounter with Neanderthals, the choice between cooperation and conflict, and an evening celebration with cooking and cave painting.</p>
+        <p><strong>Interaction &amp; design:</strong> Visitors use the exhibit in four ways: they touch real stones to make tools, play mini-games such as a “whack-a-mole” during the hunt, change chapters with the book and touch elements on the projected table. The style is illustrative and child-friendly, like children’s books and comics. More than 100 hand-drawn digital illustrations were created for it.</p>
+        <p><strong>Prototyping &amp; technology:</strong> Capacitive sensors under the table detect touch invisibly. Instead of light barriers, a barcode scanner reads which page of the book is open. A microcontroller passes the inputs to a website in the browser like a keyboard, and a projector shows the scenes on the table. Each component was tested individually and then combined. The most time-consuming part was getting the eight touch areas to work reliably.</p>
+
+        <h2>Outcome</h2>
+        <p>The result is an exhibit that combines history, hands-on interaction and learning, and sparks curiosity and empathy for our ancestors. With more time, we would use a camera instead of the barcode scanner, add further storylines and endings, and have the book printed.</p>
+      </div>
+
+      <div class="detail__galerie detail__galerie--folien">
+        <img src="../../assets/img/homo-sapiens/hs-hintergruende.jpg" alt="Drawn backgrounds: hills, river, forest and cave by day and night">
+        <img src="../../assets/img/homo-sapiens/hs-figuren.jpg" alt="Illustrated early human characters">
+        <img src="../../assets/img/homo-sapiens/hs-skizzen.jpg" alt="Sketches and storyboards from the concept phase">
+        <img src="../../assets/img/homo-sapiens/hs-aufbau.jpg" alt="Projected table with the book during set-up">
+        <img src="../../assets/img/homo-sapiens/hs-technik.jpg" alt="Diagram of the technical set-up with projector, laptop, barcode scanner and sensors">
+      </div>
+
+      <p class="abstand-oben-gross"><a href="../alle-projekte.html" class="link-pfeil">← Back to overview</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Aurelia Eidemiller</p>
+      <nav class="footer__links">
+        <a href="../impressum.html">Legal notice</a>
+        <a href="../datenschutz.html">Privacy</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

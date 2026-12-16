@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia Eidemiller – Portfolio</title>
+  <meta name="description" content="Portfolio of Aurelia Eidemiller – studies, projects and skills.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#start" class="nav__logo">AE<span>.</span></a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="#projekte">Projects</a>
+        <a href="ueber-mich.html">About me</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="nav__sprache" role="group" aria-label="Language">
+        <a href="../index.html" hreflang="de" lang="de" aria-label="Auf Deutsch umstellen">DE</a>
+        <span aria-current="true">EN</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="start" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__bild">
+          <img src="../assets/img/profil.png" alt="Portrait of Aurelia Eidemiller">
+        </div>
+        <div class="hero__text">
+          <p class="eyebrow">Portfolio · Interaction Design · HfG Schwäbisch Gmünd</p>
+          <h1>Aurelia<br><span>Eidemiller</span></h1>
+          <ul class="hero__bereiche" aria-label="Focus areas">
+            <li>UX/UI Design</li>
+            <li>Prototyping</li>
+            <li>Interface Design</li>
+            <li>Invention Design</li>
+            <li>Exhibition Design</li>
+            <li>Programming</li>
+          </ul>
+          <div class="hero__buttons">
+            <a href="#projekte" class="btn btn--primary">View projects</a>
+            <a href="ueber-mich.html" class="btn btn--ghost">About me</a>
+          </div>
+        </div>
+      </div>
+      <a href="#projekte" class="hero__scroll" aria-label="Scroll down">↓</a>
+    </section>
+    <section id="projekte" class="section section--dunkel">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects</h2>
+        </header>
+
+        <article class="projekt reveal">
+          <a href="projekte/projekt-1.html" class="projekt__bild">
+            <img class="bild--ganz" src="../assets/img/lean/lean-logo-controller.png" alt="LEAN logo next to the rendered controller">
+          </a>
+          <div class="projekt__text">
+            <span class="projekt__nr">01</span>
+            <h3>LEAN – Move with Balance</h3>
+            <p>A controller that steers a gripper robot by shifting your weight. You stand on a balance platform and steer the robot with your whole body, while a handlebar grip controls the gripper and rotation.</p>
+            <ul class="tags"><li>Interface Design</li><li>Prototyping</li><li>Arduino</li><li>3D Modelling</li></ul>
+            <a href="projekte/projekt-1.html" class="link-pfeil">View more →</a>
+          </div>
+        </article>
+
+        <article class="projekt projekt--umgekehrt reveal">
+          <a href="projekte/projekt-2.html" class="projekt__bild">
+            <img class="bild--ganz" src="../assets/img/ostalbmobil/ostalbmobil-app.png" alt="The redesigned Ostalb Mobil app on two smartphones with the app icon">
+          </a>
+          <div class="projekt__text">
+            <span class="projekt__nr">02</span>
+            <h3>Ostalb Mobil – App Redesign</h3>
+            <p>Redesign of the public transport app for the Ostalb district: a clearer interface, real-time information on platforms and delays, saved favourite routes, and ticket purchase right in the app with prices visible at a glance.</p>
+            <ul class="tags"><li>UX/UI Design</li><li>Figma</li><li>Design system</li></ul>
+            <a href="projekte/projekt-2.html" class="link-pfeil">View more →</a>
+          </div>
+        </article>
+
+        <article class="projekt reveal">
+          <a href="projekte/projekt-3.html" class="projekt__bild">
+            <img class="bild--ganz" src="../assets/img/flock/flock-gadget-app.png" alt="Flock logo, the Flock app on a smartphone and two Wisp gadgets">
+          </a>
+          <div class="projekt__text">
+            <span class="projekt__nr">03</span>
+            <h3>Flock – zusammen finden.</h3>
+            <p>An outdoor game made up of an app and Wisp, a wearable companion: players search together for “echoes”, places with local stories, and get to know new people along the way.</p>
+            <ul class="tags"><li>Invention Design</li><li>UX/UI Design</li><li>Design system</li><li>Prototyping</li></ul>
+            <a href="projekte/projekt-3.html" class="link-pfeil">View more →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="ueber-mich" class="section">
+      <div class="container ueber ueber--kurz">
+        <div class="ueber__text reveal">
+          <p class="eyebrow">Who I am</p>
+          <h2>About me</h2>
+          <p>Curious, creative and happiest in a team: I combine design, technology and prototyping to turn an idea into something you can try out.</p>
+          <p class="mehr-ueber"><a href="ueber-mich.html" class="link-pfeil">More about me →</a></p>
+        </div>
+        <div class="ueber__bild reveal">
+          <img src="../assets/img/profil-ueber.png" alt="Aurelia Eidemiller in a blue jumper, looking over one shoulder">
+        </div>
+      </div>
+    </section>
+    <section id="kontakt" class="section kontakt-bereich">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Contact</h2>
+        </header>
+        <p class="kontakt-bereich__text">Do you have questions about my projects or would you like to work together? I look forward to your message. I’m also happy to show you further projects that aren’t featured here, just ask.</p>
+        <div class="kontakt">
+          <a href="mailto:aeidemiller@googlemail.com">Email</a>
+          <a href="https://www.linkedin.com/in/aurelia-eidemiller/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener">CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Aurelia Eidemiller</p>
+      <nav class="footer__links">
+        <a href="impressum.html">Legal notice</a>
+        <a href="datenschutz.html">Privacy</a>
+        <a href="#start">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

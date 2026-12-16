@@ -80,6 +80,12 @@ h3 { font-size: 1.35rem; }
 .nav__links a { font-size: .95rem; opacity: .8; transition: opacity .2s, color .2s; }
 .nav__links a:hover, .nav__links a.aktiv { opacity: 1; color: var(--gruen); }
 .nav__toggle { display: none; }
+/* Sprachumschalter DE / EN */
+.nav__links { margin-left: auto; }
+.nav__sprache { display: flex; margin-left: 2rem; border: 1px solid var(--schwarz); border-radius: 999px; padding: 2px; font-size: .8rem; font-weight: 600; line-height: 1; }
+.nav__sprache a, .nav__sprache span { padding: .45rem .65rem; border-radius: 999px; }
+.nav__sprache span { background: var(--schwarz); color: var(--hell); }
+.nav__sprache a:hover { color: var(--gruen); }
 
 /* ---------- Buttons & Links ---------- */
 .btn {
@@ -323,6 +329,8 @@ h3 { font-size: 1.35rem; }
     display: flex; flex-direction: column; gap: 6px;
     background: none; border: 0; cursor: pointer; padding: 8px;
   }
+  .nav__sprache { margin-left: auto; margin-right: .75rem; }
+  .nav__toggle { order: 1; }
   .nav__toggle span { width: 24px; height: 2px; background: var(--schwarz); transition: transform .3s; }
   .nav.offen .nav__toggle span:first-child { transform: translateY(4px) rotate(45deg); }
   .nav.offen .nav__toggle span:last-child { transform: translateY(-4px) rotate(-45deg); }

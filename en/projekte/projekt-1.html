@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEAN – Move with Balance – Aurelia Eidemiller</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/model-viewer-config.js"></script>
+  <script type="module" src="../../js/vendor/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo">AE<span>.</span></a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav__links">
+        <a href="../index.html#projekte">Projects</a>
+        <a href="../ueber-mich.html">About me</a>
+        <a href="../index.html#kontakt">Contact</a>
+      </nav>
+      <div class="nav__sprache" role="group" aria-label="Language">
+        <a href="../../projekte/projekt-1.html" hreflang="de" lang="de" aria-label="Auf Deutsch umstellen">DE</a>
+        <span aria-current="true">EN</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="detail">
+    <div class="container">
+      <a href="../index.html#projekte" class="detail__zurueck">← Back to projects</a>
+      <p class="eyebrow">Project 01 · Interface Design</p>
+      <h1>LEAN – Move with Balance</h1>
+      <p class="detail__intro">A controller that lets you steer a gripper robot with your whole body: shifting your weight on a balance platform makes the robot drive and turn, while a handlebar grip provides fine control of rotation and the gripper.</p>
+
+      <img class="detail__hauptbild bild--ganz" src="../../assets/img/lean/lean-logo-controller.png" alt="LEAN logo next to the rendered controller">
+
+      <dl class="detail__fakten">
+        <div><dt>Semester</dt><dd>Winter 2025/26</dd></div>
+        <div><dt>Course</dt><dd>Interface Design (IG2), HfG Schwäbisch Gmünd</dd></div>
+        <div><dt>Team</dt><dd>Ajana Windisch, Aurelia Eidemiller, Shilei Xu</dd></div>
+        <div><dt>Tools</dt><dd>Blender, Arduino, 3D printing</dd></div>
+      </dl>
+
+      <div class="detail__inhalt detail__inhalt--breit">
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <h2>Brief</h2>
+            <p>We were asked to develop <strong>our own controller</strong> for a <strong>gripper robot</strong> from the prototyping lab. It had to control <strong>driving</strong> (forwards, backwards, left, right), <strong>rotation</strong>, and opening, closing and extending the <strong>gripper</strong>.</p>
+            <h2>Concept</h2>
+            <p>After an ideation phase using the <strong>Crazy Eights method</strong>, we deliberately chose the bigger challenge: a controller inspired by the <strong>Segway and balance board</strong>. Instead of using only the hands, the <strong>whole body</strong> controls the direction while the hands take care of the precise tasks. We chose an <strong>automated warehouse</strong> as the setting.</p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../../assets/img/lean/lean-rendering.jpg" alt="Rendering of the LEAN controller in a warehouse">
+          </figure>
+        </div>
+
+        <h2>My role</h2>
+        <ul class="rolle">
+          <li><strong>Prototyping:</strong> helped build the balance platform</li>
+          <li><strong>Technology:</strong> wiring and technical implementation with Arduino</li>
+          <li><strong>User testing:</strong> helped conduct the user tests</li>
+          <li><strong>3D model:</strong> built the controller in Blender and prepared the parts for 3D printing</li>
+        </ul>
+
+        <h2>Process</h2>
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p><strong>Prototyping:</strong> The balance platform went through several stages, from <strong>foam</strong> to a <strong>wooden construction</strong> to a board with stepped round wooden discs that let us set the tilt and neutral point precisely. On the technical side, we switched from a tilt sensor to <strong>buttons</strong> that are triggered by leaning. The handlebar initially worked with potentiometers and one button.</p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../../assets/img/lean/lean-prototyp-stufen.jpg" alt="Early prototypes of the balance platform made of wood and foam">
+            <img src="../../assets/img/lean/lean-verkabelung.jpg" alt="Wiring of the handlebar prototype">
+          </figure>
+        </div>
+
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p><strong>User testing:</strong> In <strong>six tests</strong>, participants first matched the functions without touching anything (<strong>affordance</strong>), then controlled a <strong>simulation</strong> of the robot. The biggest problems: <strong>overly sensitive rotation</strong>, a gripper control that was hard to recognise and an <strong>unsteady stance</strong>.</p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../../assets/img/lean/lean-usertest.jpg" alt="Test participant on the finished prototype">
+          </figure>
+        </div>
+
+        <div class="abschnitt">
+          <div class="abschnitt__text">
+            <p><strong>Revision:</strong> Buttons replaced the imprecise potentiometers, <strong>springs</strong> return the handlebar to its neutral position, a short <strong>thumb lever</strong> opens the gripper, and <strong>rails</strong> stabilise the platform. A <strong>second user test</strong> showed that the problems had been solved.</p>
+            <p><strong>Design:</strong> Mood boards and sketches led to the final product design: simple <strong>geometric shapes</strong>, a fixed base plate and a rendering in a warehouse setting. The <strong>3D model</strong> was created in <strong>Blender</strong>, and the parts came from the <strong>3D printer</strong>.</p>
+          </div>
+          <figure class="abschnitt__bild">
+            <img src="../../assets/img/lean/lean-lenker.jpg" alt="3D-printed handlebar grip">
+          </figure>
+        </div>
+      </div>
+
+      <div class="detail__inhalt ergebnis">
+        <div class="ergebnis__text">
+          <h2>Outcome</h2>
+          <p>The idea became a <strong>working</strong> controller, confirmed in user testing, with a fully developed <strong>product design</strong>. As next steps, we identified a <strong>start-stop mechanism</strong> for getting on and off safely and finer tuning of the gripper.</p>
+        </div>
+
+        <figure class="modell">
+          <model-viewer src="../../assets/models/lean-controller.glb"
+            alt="3D model of the LEAN controller"
+            camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="20deg"
+            interaction-prompt="none" shadow-intensity="0.8" exposure="1.1"
+            camera-orbit="35deg 78deg auto" environment-image="neutral"></model-viewer>
+          <figcaption>3D model from Blender: drag with the mouse to rotate, scroll to zoom.</figcaption>
+        </figure>
+      </div>
+
+      <section class="weitere">
+        <h2>More projects</h2>
+        <div class="grid grid--drei grid--zwei">
+          <a href="projekt-2.html" class="karte">
+            <img class="bild--ganz" src="../../assets/img/ostalbmobil/ostalbmobil-app.png" alt="">
+            <p class="karte__kurs">Application Design</p>
+            <h3>Ostalb Mobil – App Redesign</h3>
+            <p>Redesign of the public transport app for the Ostalb district.</p>
+          </a>
+          <a href="projekt-3.html" class="karte">
+            <img class="bild--ganz" src="../../assets/img/flock/flock-gadget-app.png" alt="">
+            <p class="karte__kurs">Invention Design</p>
+            <h3>Flock – zusammen finden.</h3>
+            <p>An outdoor game made up of an app and Wisp, a wearable companion.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Aurelia Eidemiller</p>
+      <nav class="footer__links">
+        <a href="../impressum.html">Legal notice</a>
+        <a href="../datenschutz.html">Privacy</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../js/main.js"></script>
+</body>
+</html>
